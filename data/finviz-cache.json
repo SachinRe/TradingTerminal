@@ -126,11 +126,11 @@
     "fetchedAt": "2026-11-16T21:55:35.154Z"
   },
   "AVGO": {
-    "shortInterestPct": "1.11%",
-    "daysToCover": 2.07,
+    "shortInterestPct": "1.23%",
+    "daysToCover": 2.12,
     "finvizFloat": 4680000000,
     "success": true,
-    "fetchedAt": "2026-11-13T18:28:58.112Z"
+    "fetchedAt": "2026-12-02T11:57:48.503Z"
   },
   "CGEM": {
     "shortInterestPct": "21.39%",
@@ -368,11 +368,11 @@
     "fetchedAt": "2026-10-14T17:34:58.257Z"
   },
   "AMD": {
-    "shortInterestPct": "2.37%",
-    "daysToCover": 1.6,
+    "shortInterestPct": "3.00%",
+    "daysToCover": 1.66,
     "finvizFloat": 1630000000,
     "success": true,
-    "fetchedAt": "2026-11-13T18:28:57.352Z"
+    "fetchedAt": "2026-12-02T11:57:49.104Z"
   },
   "UNH": {
     "shortInterestPct": "1.56%",
@@ -1006,11 +1006,11 @@
     "fetchedAt": "2026-11-10T18:36:17.792Z"
   },
   "OMH": {
-    "shortInterestPct": "2.63%",
-    "daysToCover": 0.02,
+    "shortInterestPct": "30.09%",
+    "daysToCover": 0.1,
     "finvizFloat": 2110000,
     "success": true,
-    "fetchedAt": "2026-11-10T18:36:18.865Z"
+    "fetchedAt": "2026-12-02T11:57:49.690Z"
   },
   "STAK": {
     "shortInterestPct": null,
@@ -1227,5 +1227,26 @@
     "finvizFloat": 38850000,
     "success": true,
     "fetchedAt": "2026-11-25T21:57:19.767Z"
+  },
+  "JEM": {
+    "shortInterestPct": null,
+    "daysToCover": 0,
+    "finvizFloat": null,
+    "success": true,
+    "fetchedAt": "2026-12-02T11:57:50.281Z"
+  },
+  "PCVX": {
+    "shortInterestPct": "9.65%",
+    "daysToCover": 6.09,
+    "finvizFloat": 154670000,
+    "success": true,
+    "fetchedAt": "2026-12-02T11:57:50.873Z"
+  },
+  "ABTC": {
+    "shortInterestPct": "15.79%",
+    "daysToCover": 3.02,
+    "finvizFloat": 25800000,
+    "success": true,
+    "fetchedAt": "2026-12-02T11:57:51.476Z"
   }
 }

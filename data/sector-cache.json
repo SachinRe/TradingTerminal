@@ -4437,5 +4437,71 @@
     "industry": "Asset Management",
     "mktCap": 20700639809,
     "float": null
+  },
+  "JEM": {
+    "sector": "Consumer Cyclical",
+    "industry": "Apparel - Retail",
+    "mktCap": 1286481,
+    "float": null
+  },
+  "PCVX": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "mktCap": 7914999050,
+    "float": null
+  },
+  "SLGL": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "mktCap": 867609735,
+    "float": null
+  },
+  "GOSS": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "mktCap": 58350361,
+    "float": null
+  },
+  "FNUC": {
+    "sector": "Basic Materials",
+    "industry": "Industrial Materials",
+    "mktCap": 24365601,
+    "float": null
+  },
+  "AIOS": {
+    "sector": "Technology",
+    "industry": "Information Technology Services",
+    "mktCap": 1627503,
+    "float": null
+  },
+  "AGCC": {
+    "sector": "Consumer Defensive",
+    "industry": "Beverages - Wineries & Distilleries",
+    "mktCap": 276400245,
+    "float": null
+  },
+  "OSCX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Leveraged",
+    "mktCap": 4617491,
+    "float": null
+  },
+  "IPXG": {
+    "sector": "Financial Services",
+    "industry": "Financial - Conglomerates",
+    "mktCap": 170861300,
+    "float": null
+  },
+  "SGOV": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Bonds",
+    "mktCap": 95875745281,
+    "float": null
+  },
+  "YAAS": {
+    "sector": "Technology",
+    "industry": "Software - Application",
+    "mktCap": 14068191,
+    "float": null
   }
 }

@@ -6630,5 +6630,116 @@
         "mktCap": 711319905
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "up": [
+      {
+        "ticker": "JEM",
+        "price": 14.03,
+        "changePct": 658.38,
+        "sector": "Consumer Cyclical",
+        "industry": "Apparel - Retail",
+        "mktCap": 1286481
+      },
+      {
+        "ticker": "OMH",
+        "price": 11.22,
+        "changePct": 162.15,
+        "sector": "Real Estate",
+        "industry": "Real Estate - Services",
+        "mktCap": 3392621
+      },
+      {
+        "ticker": "BNAI",
+        "price": 16.49,
+        "changePct": 53.68,
+        "sector": "Technology",
+        "industry": "Software - Infrastructure",
+        "mktCap": 55184636
+      },
+      {
+        "ticker": "ABTC",
+        "price": 5.83,
+        "changePct": 44.67,
+        "sector": "Financial Services",
+        "industry": "Financial - Capital Markets",
+        "mktCap": 639357168
+      },
+      {
+        "ticker": "FNUC",
+        "price": 7.99,
+        "changePct": 37.76,
+        "sector": "Basic Materials",
+        "industry": "Industrial Materials",
+        "mktCap": 24365601
+      },
+      {
+        "ticker": "SLGL",
+        "price": 265,
+        "changePct": 36.71,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 867609735
+      },
+      {
+        "ticker": "BEG",
+        "price": 24.47,
+        "changePct": 35.12,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 15567161
+      },
+      {
+        "ticker": "AIOS",
+        "price": 7.02,
+        "changePct": 32.7,
+        "sector": "Technology",
+        "industry": "Information Technology Services",
+        "mktCap": 1627503
+      },
+      {
+        "ticker": "DRUG",
+        "price": 31.51,
+        "changePct": 32.01,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 258438372
+      },
+      {
+        "ticker": "AGCC",
+        "price": 12.13,
+        "changePct": 28.91,
+        "sector": "Consumer Defensive",
+        "industry": "Beverages - Wineries & Distilleries",
+        "mktCap": 276400245
+      },
+      {
+        "ticker": "YAAS",
+        "price": 5.08,
+        "changePct": 28.61,
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "mktCap": 14068191
+      }
+    ],
+    "down": [
+      {
+        "ticker": "PCVX",
+        "price": 50,
+        "changePct": -23.12,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 7914999050
+      },
+      {
+        "ticker": "RGTZ",
+        "price": 19.3,
+        "changePct": -22.71,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 21695535
+      }
+    ]
   }
 ]
