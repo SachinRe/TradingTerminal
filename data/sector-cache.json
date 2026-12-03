@@ -4503,5 +4503,101 @@
     "industry": "Software - Application",
     "mktCap": 14068191,
     "float": null
+  },
+  "EZGO": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto - Recreational Vehicles",
+    "mktCap": 1230793,
+    "float": null
+  },
+  "MPU": {
+    "sector": "Communication Services",
+    "industry": "Entertainment",
+    "mktCap": 1059542,
+    "float": null
+  },
+  "TVGN": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "mktCap": 38393970,
+    "float": null
+  },
+  "AGXI": {
+    "sector": "Financial Services",
+    "industry": "Financial - Conglomerates",
+    "mktCap": 1090449328,
+    "float": null
+  },
+  "ANTX": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "mktCap": 237906685,
+    "float": null
+  },
+  "PGIRX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Global",
+    "mktCap": 115000262,
+    "float": null
+  },
+  "PGIIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Global",
+    "mktCap": 118874856,
+    "float": null
+  },
+  "POLRX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 1931934680,
+    "float": null
+  },
+  "POLIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 1995662042,
+    "float": null
+  },
+  "WSTAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 5614318006,
+    "float": null
+  },
+  "IYGIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 4614806011,
+    "float": null
+  },
+  "MDB": {
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "mktCap": 21787400386,
+    "float": null
+  },
+  "WMGYX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 1994280599,
+    "float": null
+  },
+  "IVOYX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 526605588,
+    "float": null
+  },
+  "M": {
+    "sector": "Consumer Cyclical",
+    "industry": "Department Stores",
+    "mktCap": 5476881690,
+    "float": null
+  },
+  "LFST": {
+    "sector": "Healthcare",
+    "industry": "Medical - Care Facilities",
+    "mktCap": 4896860080,
+    "float": null
   }
 }

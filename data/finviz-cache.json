@@ -77,11 +77,11 @@
     "fetchedAt": "2026-11-16T21:55:33.644Z"
   },
   "GOOG": {
-    "shortInterestPct": "1.17%",
-    "daysToCover": 3.07,
+    "shortInterestPct": "1.11%",
+    "daysToCover": 2.61,
     "finvizFloat": 5130000000,
     "success": true,
-    "fetchedAt": "2026-11-16T21:55:34.398Z"
+    "fetchedAt": "2026-12-03T13:38:11.220Z"
   },
   "WHLR": {
     "shortInterestPct": "11.51%",
@@ -340,11 +340,11 @@
     "fetchedAt": "2026-10-12T21:13:18.184Z"
   },
   "NVDA": {
-    "shortInterestPct": "1.21%",
-    "daysToCover": 1.93,
+    "shortInterestPct": "1.32%",
+    "daysToCover": 1.6,
     "finvizFloat": 23190000000,
     "success": true,
-    "fetchedAt": "2026-11-16T21:55:31.357Z"
+    "fetchedAt": "2026-12-03T13:38:10.011Z"
   },
   "SKYD": {
     "shortInterestPct": "22.48%",
@@ -412,10 +412,10 @@
   },
   "NFLX": {
     "shortInterestPct": null,
-    "daysToCover": 2.39,
+    "daysToCover": 2.29,
     "finvizFloat": null,
     "success": true,
-    "fetchedAt": "2026-11-04T18:34:38.539Z"
+    "fetchedAt": "2026-12-03T13:38:10.613Z"
   },
   "FMC": {
     "shortInterestPct": "24.77%",
@@ -439,11 +439,11 @@
     "fetchedAt": "2026-11-02T21:55:03.577Z"
   },
   "CRM": {
-    "shortInterestPct": "3.29%",
-    "daysToCover": 2.39,
+    "shortInterestPct": "2.78%",
+    "daysToCover": 2.46,
     "finvizFloat": 797050000,
     "success": true,
-    "fetchedAt": "2026-11-17T15:33:57.512Z"
+    "fetchedAt": "2026-12-03T13:38:11.820Z"
   },
   "MAN": {
     "shortInterestPct": "9.69%",
@@ -1248,5 +1248,12 @@
     "finvizFloat": 25800000,
     "success": true,
     "fetchedAt": "2026-12-02T11:57:51.476Z"
+  },
+  "EZGO": {
+    "shortInterestPct": null,
+    "daysToCover": 0.01,
+    "finvizFloat": null,
+    "success": true,
+    "fetchedAt": "2026-12-03T13:38:12.413Z"
   }
 }

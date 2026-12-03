@@ -6741,5 +6741,148 @@
         "mktCap": 21695535
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "up": [
+      {
+        "ticker": "EZGO",
+        "price": 5.32,
+        "changePct": 329.03,
+        "sector": "Consumer Cyclical",
+        "industry": "Auto - Recreational Vehicles",
+        "mktCap": 1230793
+      },
+      {
+        "ticker": "RETO",
+        "price": 30.99,
+        "changePct": 176.94,
+        "sector": "Basic Materials",
+        "industry": "Construction Materials",
+        "mktCap": 1578990
+      },
+      {
+        "ticker": "JEM",
+        "price": 31.94,
+        "changePct": 127.66,
+        "sector": "Consumer Cyclical",
+        "industry": "Apparel - Retail",
+        "mktCap": 1286481
+      },
+      {
+        "ticker": "AGXI",
+        "price": 33.45,
+        "changePct": 47.36,
+        "sector": "Financial Services",
+        "industry": "Financial - Conglomerates",
+        "mktCap": 1090449328
+      },
+      {
+        "ticker": "MPU",
+        "price": 9.27,
+        "changePct": 35.33,
+        "sector": "Communication Services",
+        "industry": "Entertainment",
+        "mktCap": 1059542
+      },
+      {
+        "ticker": "TVGN",
+        "price": 9.22,
+        "changePct": 28.41,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 38393970
+      },
+      {
+        "ticker": "RMTX",
+        "price": 35.12,
+        "changePct": 27.9,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 13938463
+      },
+      {
+        "ticker": "MAAS",
+        "price": 12.83,
+        "changePct": 26.78,
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "mktCap": 6773382975
+      },
+      {
+        "ticker": "CBIO",
+        "price": 26.48,
+        "changePct": 23.45,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 515186448
+      },
+      {
+        "ticker": "ANTX",
+        "price": 6.27,
+        "changePct": 22.22,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 237906685
+      }
+    ],
+    "down": [
+      {
+        "ticker": "PGIRX",
+        "price": 11.24,
+        "changePct": -42.62,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Global",
+        "mktCap": 115000262
+      },
+      {
+        "ticker": "PGIIX",
+        "price": 11.98,
+        "changePct": -41.07,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Global",
+        "mktCap": 118874856
+      },
+      {
+        "ticker": "POLRX",
+        "price": 18.99,
+        "changePct": -34.52,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 1931934680
+      },
+      {
+        "ticker": "POLIX",
+        "price": 20.82,
+        "changePct": -32.49,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 1995662042
+      },
+      {
+        "ticker": "WSTAX",
+        "price": 51.17,
+        "changePct": -26.63,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 5614318006
+      },
+      {
+        "ticker": "IYGIX",
+        "price": 30.71,
+        "changePct": -25.86,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 4614806011
+      },
+      {
+        "ticker": "GIBO",
+        "price": 65.02,
+        "changePct": -25.6,
+        "sector": "Communication Services",
+        "industry": "Internet Content & Information",
+        "mktCap": 83871469
+      }
+    ]
   }
 ]
