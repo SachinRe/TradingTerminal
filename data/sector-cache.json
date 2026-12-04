@@ -4709,5 +4709,53 @@
     "industry": "Computer Hardware",
     "mktCap": 4123679490,
     "float": null
+  },
+  "ATRC": {
+    "sector": "Healthcare",
+    "industry": "Medical - Instruments & Supplies",
+    "mktCap": 3361889124,
+    "float": null
+  },
+  "BYND": {
+    "sector": "Consumer Defensive",
+    "industry": "Packaged Foods",
+    "mktCap": 149107815,
+    "float": null
+  },
+  "FRHC": {
+    "sector": "Financial Services",
+    "industry": "Financial - Conglomerates",
+    "mktCap": 8359065931,
+    "float": null
+  },
+  "RACC": {
+    "sector": "Financial Services",
+    "industry": "Shell Companies",
+    "mktCap": 80160250,
+    "float": null
+  },
+  "FBYD": {
+    "sector": "Industrials",
+    "industry": "Conglomerates",
+    "mktCap": 267537775,
+    "float": null
+  },
+  "IREG": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Leveraged",
+    "mktCap": 268288,
+    "float": null
+  },
+  "S": {
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "mktCap": 10912247760,
+    "float": null
+  },
+  "ONDG": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Leveraged",
+    "mktCap": 119458427,
+    "float": null
   }
 }

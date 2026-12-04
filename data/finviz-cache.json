@@ -273,11 +273,11 @@
     "fetchedAt": "2026-10-03T17:36:32.899Z"
   },
   "TSLA": {
-    "shortInterestPct": "2.34%",
-    "daysToCover": 1.76,
+    "shortInterestPct": "2.25%",
+    "daysToCover": 1.75,
     "finvizFloat": 2820000000,
     "success": true,
-    "fetchedAt": "2026-11-19T14:08:39.679Z"
+    "fetchedAt": "2026-12-04T21:43:10.313Z"
   },
   "MXL": {
     "shortInterestPct": "5.68%",
@@ -1276,5 +1276,26 @@
     "finvizFloat": 650000,
     "success": true,
     "fetchedAt": "2026-12-04T13:52:27.656Z"
+  },
+  "ATRC": {
+    "shortInterestPct": "8.48%",
+    "daysToCover": 4.07,
+    "finvizFloat": 48930000,
+    "success": true,
+    "fetchedAt": "2026-12-04T21:43:10.905Z"
+  },
+  "BYND": {
+    "shortInterestPct": "37.60%",
+    "daysToCover": 4.94,
+    "finvizFloat": 16920000,
+    "success": true,
+    "fetchedAt": "2026-12-04T21:43:11.503Z"
+  },
+  "GOVX": {
+    "shortInterestPct": null,
+    "daysToCover": 0.39,
+    "finvizFloat": null,
+    "success": true,
+    "fetchedAt": "2026-12-04T21:43:12.087Z"
   }
 }

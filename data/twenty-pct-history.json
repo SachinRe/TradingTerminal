@@ -6889,254 +6889,126 @@
     "date": "2026-12-04",
     "up": [
       {
-        "ticker": "CCTG",
-        "price": 12.31,
-        "changePct": 145.95,
-        "sector": "Industrials",
-        "industry": "Electrical Equipment & Parts",
-        "mktCap": 8050851
-      },
-      {
-        "ticker": "WQEY",
-        "price": 11,
-        "changePct": 49.46,
-        "sector": "Technology",
-        "industry": "Information Technology Services",
-        "mktCap": 91897740
-      },
-      {
-        "ticker": "CHSN",
-        "price": 5.49,
-        "changePct": 40.77,
-        "sector": "Consumer Defensive",
-        "industry": "Food Confectioners",
-        "mktCap": 12766276
-      },
-      {
-        "ticker": "IONX",
-        "price": 12.89,
-        "changePct": 40.72,
-        "sector": "Financial Services",
-        "industry": "Asset Management",
-        "mktCap": 7941871
-      },
-      {
-        "ticker": "IONL",
-        "price": 7.37,
-        "changePct": 40.65,
+        "ticker": "ONDG",
+        "price": 12.0639,
+        "changePct": 1756.27,
         "sector": "Financial Services",
         "industry": "Asset Management - Leveraged",
-        "mktCap": 3859136
+        "mktCap": 119458427
       },
       {
-        "ticker": "ARQQ",
-        "price": 26.05,
-        "changePct": 39.12,
-        "sector": "Technology",
-        "industry": "Software - Application",
-        "mktCap": 277742304
-      },
-      {
-        "ticker": "ZECX",
-        "price": 37.825,
-        "changePct": 35.09,
-        "sector": "Financial Services",
-        "industry": "Asset Management",
-        "mktCap": 38
-      },
-      {
-        "ticker": "FNUC",
-        "price": 10.71,
-        "changePct": 33.54,
-        "sector": "Basic Materials",
-        "industry": "Industrial Materials",
-        "mktCap": 24365601
+        "ticker": "JAGX",
+        "price": 8.48,
+        "changePct": 61.52,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 14960120
       },
       {
         "ticker": "GOVX",
-        "price": 5.41,
-        "changePct": 32.27,
+        "price": 8.31,
+        "changePct": 53.6,
         "sector": "Healthcare",
         "industry": "Biotechnology",
         "mktCap": 2945491
       },
       {
-        "ticker": "QPUX",
-        "price": 6.24,
-        "changePct": 31.37,
-        "sector": "Financial Services",
-        "industry": "Asset Management",
-        "mktCap": 19036273
+        "ticker": "ATRC",
+        "price": 66.02,
+        "changePct": 23.89,
+        "sector": "Healthcare",
+        "industry": "Medical - Instruments & Supplies",
+        "mktCap": 3361889124
       },
       {
-        "ticker": "SMST",
-        "price": 40.58,
-        "changePct": 30.78,
-        "sector": "Financial Services",
-        "industry": "Asset Management",
-        "mktCap": 8061554
+        "ticker": "FBYD",
+        "price": 5.45,
+        "changePct": 23.86,
+        "sector": "Industrials",
+        "industry": "Conglomerates",
+        "mktCap": 267537775
       },
       {
-        "ticker": "NTSK",
-        "price": 37.03,
-        "changePct": 30.76,
-        "sector": "Technology",
-        "industry": "Software - Infrastructure",
-        "mktCap": 15130003420
+        "ticker": "CTY",
+        "price": 29.91,
+        "changePct": 23.04,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 215951940
       },
       {
-        "ticker": "PALU",
-        "price": 75.9,
-        "changePct": 28.25,
-        "sector": "Financial Services",
-        "industry": "Asset Management - Leveraged",
-        "mktCap": 30168490
-      },
-      {
-        "ticker": "PANG",
-        "price": 46.61,
-        "changePct": 28.23,
+        "ticker": "RGTZ",
+        "price": 14.52,
+        "changePct": 22.74,
         "sector": "Financial Services",
         "industry": "Asset Management - Leveraged",
-        "mktCap": 8764600
+        "mktCap": 21695535
       },
       {
-        "ticker": "QNT",
-        "price": 56.15,
-        "changePct": 27.64,
-        "sector": "Technology",
-        "industry": "Computer Hardware",
-        "mktCap": 14784751443
+        "ticker": "BYND",
+        "price": 7.95,
+        "changePct": 22.31,
+        "sector": "Consumer Defensive",
+        "industry": "Packaged Foods",
+        "mktCap": 149107815
       },
       {
-        "ticker": "CRWL",
-        "price": 97.59,
-        "changePct": 27.4,
-        "sector": "Financial Services",
-        "industry": "Asset Management - Leveraged",
-        "mktCap": 72701867
-      },
-      {
-        "ticker": "NETG",
+        "ticker": "QBTZ",
         "price": 24.05,
-        "changePct": 26.91,
+        "changePct": 22.02,
         "sector": "Financial Services",
         "industry": "Asset Management - Leveraged",
-        "mktCap": 353031
-      },
-      {
-        "ticker": "WYY",
-        "price": 8.39,
-        "changePct": 25.22,
-        "sector": "Technology",
-        "industry": "Information Technology Services",
-        "mktCap": 54082875
-      },
-      {
-        "ticker": "SBIT",
-        "price": 69.46,
-        "changePct": 23.62,
-        "sector": "Financial Services",
-        "industry": "Asset Management - Leveraged",
-        "mktCap": 173785794
-      },
-      {
-        "ticker": "IONQ",
-        "price": 34.64,
-        "changePct": 20.32,
-        "sector": "Technology",
-        "industry": "Computer Hardware",
-        "mktCap": 15878903588
-      }
-    ],
-    "down": [
-      {
-        "ticker": "RETO",
-        "price": 10.37,
-        "changePct": -66.54,
-        "sector": "Basic Materials",
-        "industry": "Construction Materials",
-        "mktCap": 1578990
+        "mktCap": 12559606
       },
       {
         "ticker": "IONZ",
-        "price": 13.82,
-        "changePct": -40.66,
+        "price": 16.71,
+        "changePct": 20.91,
         "sector": "Financial Services",
         "industry": "Asset Management",
         "mktCap": 17538250
       },
       {
         "ticker": "BNAI",
-        "price": 10.36,
-        "changePct": -36.01,
+        "price": 12.46,
+        "changePct": 20.27,
         "sector": "Technology",
         "industry": "Software - Infrastructure",
         "mktCap": 55184636
+      }
+    ],
+    "down": [
+      {
+        "ticker": "AGXI",
+        "price": 21.2,
+        "changePct": -41.32,
+        "sector": "Financial Services",
+        "industry": "Financial - Conglomerates",
+        "mktCap": 1090449328
       },
       {
-        "ticker": "AI",
-        "price": 7.19,
-        "changePct": -34.46,
-        "sector": "Technology",
-        "industry": "Software - Application",
-        "mktCap": 1117680302
+        "ticker": "RACC",
+        "price": 10.31,
+        "changePct": -35.56,
+        "sector": "Financial Services",
+        "industry": "Shell Companies",
+        "mktCap": 80160250
       },
       {
-        "ticker": "RGTZ",
-        "price": 11.83,
-        "changePct": -32.71,
+        "ticker": "FRHC",
+        "price": 131.01,
+        "changePct": -25.4,
+        "sector": "Financial Services",
+        "industry": "Financial - Conglomerates",
+        "mktCap": 8359065931
+      },
+      {
+        "ticker": "MRAL",
+        "price": 5.67,
+        "changePct": -24.8,
         "sector": "Financial Services",
         "industry": "Asset Management - Leveraged",
-        "mktCap": 21695535
-      },
-      {
-        "ticker": "MSTP",
-        "price": 5.01,
-        "changePct": -30.61,
-        "sector": "Financial Services",
-        "industry": "Asset Management - Leveraged",
-        "mktCap": 46267
-      },
-      {
-        "ticker": "VSXY",
-        "price": 69.26,
-        "changePct": -28.32,
-        "sector": "Consumer Cyclical",
-        "industry": "Apparel - Retail",
-        "mktCap": 5524454640
-      },
-      {
-        "ticker": "QBTZ",
-        "price": 19.71,
-        "changePct": -27.56,
-        "sector": "Financial Services",
-        "industry": "Asset Management - Leveraged",
-        "mktCap": 12559606
-      },
-      {
-        "ticker": "PDBC",
-        "price": 13.38,
-        "changePct": -25.46,
-        "sector": "Financial Services",
-        "industry": "Asset Management - Income",
-        "mktCap": 4064786801
-      },
-      {
-        "ticker": "EVMT",
-        "price": 11.655,
-        "changePct": -25.05,
-        "sector": "Financial Services",
-        "industry": "Asset Management",
-        "mktCap": 5583211
-      },
-      {
-        "ticker": "BLBD",
-        "price": 43.78,
-        "changePct": -24.22,
-        "sector": "Consumer Cyclical",
-        "industry": "Auto - Manufacturers",
-        "mktCap": 1372374418
+        "mktCap": 4579210
       },
       {
         "ticker": "DNLAX",
@@ -7147,20 +7019,12 @@
         "mktCap": 743217022
       },
       {
-        "ticker": "BTCU",
-        "price": 10.01,
-        "changePct": -23.73,
+        "ticker": "IREG",
+        "price": 9.58,
+        "changePct": -22.66,
         "sector": "Financial Services",
         "industry": "Asset Management - Leveraged",
-        "mktCap": 1001000
-      },
-      {
-        "ticker": "BITU",
-        "price": 5.56,
-        "changePct": -23.73,
-        "sector": "Financial Services",
-        "industry": "Asset Management - Leveraged",
-        "mktCap": 135701586
+        "mktCap": 268288
       }
     ]
   }
