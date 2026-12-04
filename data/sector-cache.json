@@ -546,7 +546,8 @@
   "SBIT": {
     "sector": "Financial Services",
     "industry": "Asset Management - Leveraged",
-    "mktCap": 80257884
+    "mktCap": 173785794,
+    "float": null
   },
   "HELP": {
     "sector": "Healthcare",
@@ -730,7 +731,8 @@
   "MSTR": {
     "sector": "Technology",
     "industry": "Software - Application",
-    "mktCap": 50917967360
+    "mktCap": 28576585440,
+    "float": null
   },
   "CRML": {
     "sector": "Basic Materials",
@@ -4598,6 +4600,114 @@
     "sector": "Healthcare",
     "industry": "Medical - Care Facilities",
     "mktCap": 4896860080,
+    "float": null
+  },
+  "AI": {
+    "sector": "Technology",
+    "industry": "Software - Application",
+    "mktCap": 1117680302,
+    "float": null
+  },
+  "CCTG": {
+    "sector": "Industrials",
+    "industry": "Electrical Equipment & Parts",
+    "mktCap": 8050851,
+    "float": null
+  },
+  "WQEY": {
+    "sector": "Technology",
+    "industry": "Information Technology Services",
+    "mktCap": 91897740,
+    "float": null
+  },
+  "CHSN": {
+    "sector": "Consumer Defensive",
+    "industry": "Food Confectioners",
+    "mktCap": 12766276,
+    "float": null
+  },
+  "ZECX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 38,
+    "float": null
+  },
+  "GOVX": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "mktCap": 2945491,
+    "float": null
+  },
+  "NTSK": {
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "mktCap": 15130003420,
+    "float": null
+  },
+  "QNT": {
+    "sector": "Technology",
+    "industry": "Computer Hardware",
+    "mktCap": 14784751443,
+    "float": null
+  },
+  "VSXY": {
+    "sector": "Consumer Cyclical",
+    "industry": "Apparel - Retail",
+    "mktCap": 5524454640,
+    "float": null
+  },
+  "PDBC": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Income",
+    "mktCap": 4064786801,
+    "float": null
+  },
+  "EVMT": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 5583211,
+    "float": null
+  },
+  "BLBD": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto - Manufacturers",
+    "mktCap": 1372374418,
+    "float": null
+  },
+  "DNLAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 743217022,
+    "float": null
+  },
+  "BTCU": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Leveraged",
+    "mktCap": 1001000,
+    "float": null
+  },
+  "BITU": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Leveraged",
+    "mktCap": 135701586,
+    "float": null
+  },
+  "MAXI": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Cryptocurrency",
+    "mktCap": 15381288,
+    "float": null
+  },
+  "LE": {
+    "sector": "Consumer Cyclical",
+    "industry": "Apparel - Retail",
+    "mktCap": 211536472,
+    "float": null
+  },
+  "RGTI": {
+    "sector": "Technology",
+    "industry": "Computer Hardware",
+    "mktCap": 4123679490,
     "float": null
   }
 }

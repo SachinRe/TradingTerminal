@@ -119,11 +119,11 @@
     "fetchedAt": "2026-11-16T21:55:32.122Z"
   },
   "ORCL": {
-    "shortInterestPct": "2.49%",
-    "daysToCover": 1.4,
-    "finvizFloat": 1860000000,
+    "shortInterestPct": "2.74%",
+    "daysToCover": 1.49,
+    "finvizFloat": 1910000000,
     "success": true,
-    "fetchedAt": "2026-11-16T21:55:35.154Z"
+    "fetchedAt": "2026-12-04T13:52:26.125Z"
   },
   "AVGO": {
     "shortInterestPct": "1.23%",
@@ -203,11 +203,11 @@
     "fetchedAt": "2026-09-24T17:31:44.298Z"
   },
   "MSFT": {
-    "shortInterestPct": "0.90%",
-    "daysToCover": 2.74,
+    "shortInterestPct": "0.92%",
+    "daysToCover": 2.75,
     "finvizFloat": 7310000000,
     "success": true,
-    "fetchedAt": "2026-11-03T13:30:19.278Z"
+    "fetchedAt": "2026-12-04T13:52:25.354Z"
   },
   "AESI": {
     "shortInterestPct": "29.97%",
@@ -1255,5 +1255,26 @@
     "finvizFloat": null,
     "success": true,
     "fetchedAt": "2026-12-03T13:38:12.413Z"
+  },
+  "AI": {
+    "shortInterestPct": "27.65%",
+    "daysToCover": 7.78,
+    "finvizFloat": 143280000,
+    "success": true,
+    "fetchedAt": "2026-12-04T13:52:24.592Z"
+  },
+  "ARQQ": {
+    "shortInterestPct": "33.13%",
+    "daysToCover": 3.82,
+    "finvizFloat": 6210000,
+    "success": true,
+    "fetchedAt": "2026-12-04T13:52:26.891Z"
+  },
+  "CCTG": {
+    "shortInterestPct": "1.42%",
+    "daysToCover": 0.02,
+    "finvizFloat": 650000,
+    "success": true,
+    "fetchedAt": "2026-12-04T13:52:27.656Z"
   }
 }
