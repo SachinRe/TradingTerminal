@@ -724,7 +724,7 @@
       <span id="mm-regime-badge" class="privacy-badge">REGIME: —</span>
       <span id="last-refresh">List: —</span>
       <span class="privacy-badge" id="privacy-badge">PRIVATE</span>
-      <button class="btn btn-sm" onclick="refreshCandidates()" title="Refresh candidate list">↻ Refresh</button>
+      <button class="btn btn-sm" onclick="refreshCandidates()" title="Reload the latest scheduled data and re-sort the list">↻ Refresh</button>
       <button class="btn btn-sm" onclick="toggleSettings()" title="Settings">⚙</button>
     </div>
   </div>
@@ -5716,6 +5716,7 @@
             const d = new Date(data.generatedAt);
             const bits = [`Last scheduled refresh: <strong>${d.toLocaleString()}</strong> (slot: ${data.generatedSlot || "—"}).`];
             bits.push(`Pre-market screener: ${screener.available ? screener.candidates.length + " candidates (Financial Modeling Prep)" : "<span class='neg'>" + (screener.note || "no data") + "</span>"}.`);
+            bits.push(`<span style="color:#f59e0b;">Note: the gainers/losers/most-active <em>lists</em> come from FMP's free tier, which is end-of-day, so before the open they show the previous session's movers. Prices and volume on those names are live from Alpaca.</span>`);
             bits.push(`Trader buzz: ${buzz.length ? buzz.length + " tickers (StockTwits trending)" : "<span class='neg'>no data this run</span>"}.`);
             statusBody.innerHTML = bits.join(" ");
           } else {
@@ -5736,6 +5737,9 @@
     }
 
     function refreshCandidates() {
+      // Also re-pull data/candidates.json (cache-busted) so the button shows what the
+      // last scheduled run produced, not just a re-sort of what was already loaded.
+      try { loadLiveWatchlistData(); } catch (e) {}
       // In a live system this would re-query Briefing, WSJ, Bloomberg, X, volume screens, etc.
       // Here we re-sort, re-render, and stamp the time so the hourly cadence is visible.
       candidates.sort((a, b) => b.score - a.score);
