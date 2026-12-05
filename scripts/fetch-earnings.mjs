@@ -31,13 +31,16 @@ export function buildRows(raw, from, to) {
     const d = String(r.date || "").slice(0, 10);
     if (d < from || d > to) continue;
     const wd = dow(d); if (wd === 0 || wd === 6) continue;
-    const e = r.epsEstimated != null ? Number(r.epsEstimated) : null;
-    const rev = r.revenueEstimated != null ? Number(r.revenueEstimated) : null;
+    const e0 = r.epsEstimated ?? r.epsEstimate, rv0 = r.revenueEstimated ?? r.revenueEstimate; // FMP / Finnhub field names
+    const e = e0 != null ? Number(e0) : null;
+    const rev = rv0 != null ? Number(rv0) : null;
     if (e == null && rev == null) continue; // no analyst coverage = noise
     const k = s + "|" + d; if (seen.has(k)) continue; seen.add(k);
     const row = { s, d };
     if (e != null && isFinite(e)) row.e = e;
     if (rev != null && isFinite(rev)) row.r = rev;
+    const h = String(r.hour || r.time || "").toLowerCase(); // Finnhub: bmo / amc / dmh
+    if (h === "bmo") row.t = "B"; else if (h === "amc") row.t = "A";
     if (rev != null && rev >= 3e9) row.k = 1; // "key name" = est. quarterly revenue >= $3B
     rows.push(row);
   }
@@ -45,21 +48,31 @@ export function buildRows(raw, from, to) {
   return rows;
 }
 
-async function main() {
-  const key = process.env.FMP_API_KEY;
-  if (!key) throw new Error("FMP_API_KEY secret is not set");
-  const { from, to } = windowFor(pacificToday());
-  const url = `https://financialmodelingprep.com/stable/earnings-calendar?from=${from}&to=${to}&apikey=${key}`;
-  const res = await fetch(url);
+async function fetchRaw(from, to) {
+  // Prefer Finnhub (free key; gives before-open/after-close + full coverage). Falls back to FMP.
+  const fh = process.env.FINNHUB_API_KEY, fmp = process.env.FMP_API_KEY;
+  if (fh) {
+    const res = await fetch(`https://finnhub.io/api/v1/calendar/earnings?from=${from}&to=${to}&token=${fh}`);
+    if (!res.ok) throw new Error(`Finnhub calendar/earnings failed: HTTP ${res.status}`);
+    const j = await res.json();
+    return { raw: j.earningsCalendar || [], source: "Finnhub /calendar/earnings" };
+  }
+  if (!fmp) throw new Error("Neither FINNHUB_API_KEY nor FMP_API_KEY secret is set");
+  const res = await fetch(`https://financialmodelingprep.com/stable/earnings-calendar?from=${from}&to=${to}&apikey=${fmp}`);
   if (!res.ok) throw new Error(`FMP earnings-calendar failed: HTTP ${res.status}${res.status === 402 ? " (endpoint not included in this FMP plan)" : ""}`);
-  const raw = await res.json();
+  return { raw: await res.json(), source: "Financial Modeling Prep /stable/earnings-calendar (free plan returns very few names)" };
+}
+
+async function main() {
+  const { from, to } = windowFor(pacificToday());
+  const { raw, source } = await fetchRaw(from, to);
   const rows = buildRows(raw, from, to);
-  if (!rows.length) throw new Error(`FMP returned 0 usable rows for ${from}..${to} (raw ${Array.isArray(raw) ? raw.length : "n/a"}) — keeping previous file`);
-  const out = { generatedAt: new Date().toISOString(), source: "Financial Modeling Prep /stable/earnings-calendar", from, to, rows };
+  if (!rows.length) throw new Error(`${source} returned 0 usable rows for ${from}..${to} (raw ${Array.isArray(raw) ? raw.length : "n/a"}) — keeping previous file`);
+  const out = { generatedAt: new Date().toISOString(), source, from, to, hasTiming: rows.some(r => r.t), rows };
   const p = path.join(process.cwd(), "data", "earnings.json");
   await mkdir(path.dirname(p), { recursive: true });
   await writeFile(p, JSON.stringify(out));
-  console.log(`Wrote ${p}: ${rows.length} rows, ${from}..${to}, ${rows.filter(r => r.k).length} key names`);
+  console.log(`Wrote ${p}: ${rows.length} rows from ${source}, ${from}..${to}, ${rows.filter(r => r.k).length} key names, ${rows.filter(r => r.t).length} with timing`);
 }
 
 if (process.argv[1] && import.meta.url === new URL(process.argv[1], "file://").href) {
