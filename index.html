@@ -2576,7 +2576,7 @@
           <header>
             <div>
               <div class="ec-crumb">Discover &amp; Qualify · Earnings</div>
-              <h1>Earnings Calendar, Nov 18–27</h1>
+              <h1 id="ec-title">Earnings Calendar, Nov 18–27</h1>
               <div class="ec-asof" id="ec-asof">Data as of Wed Nov 18, 2026 pre-market · times in PT</div>
             </div>
             <div class="ec-controls">
@@ -2588,6 +2588,7 @@
               <input type="search" id="ec-q" placeholder="Find ticker" aria-label="Find ticker">
             </div>
           </header>
+          <div class="ec-hint" id="ec-banner" style="display:none"></div>
           <section id="ec-flag" aria-label="Your names reporting"></section>
           <section class="ec-summary" id="ec-summary" aria-label="Summary"></section>
           <section aria-label="Calendar"><div class="ec-calwrap"><div class="ec-cal" id="ec-cal"></div></div></section>
@@ -2600,12 +2601,12 @@
           </div>
           <section id="ec-detail" aria-live="polite"></section>
           <section style="display:flex;flex-direction:column;gap:10px" aria-label="Material news">
-            <h2>Material news to know before trading these</h2>
+            <h2>Material news to know before trading these <span style="font-weight:400;color:var(--muted);font-size:12px">· hand-written, not automated</span></h2>
             <div class="ec-news" id="ec-news"></div>
           </section>
           <section class="ec-foot">
             <div>Dates and times change. Confirm on the company's investor-relations page before holding a position through a report. Not investment advice.</div>
-            <div>Calendar sources: <a href="https://howmanytradingdays.com/earnings" target="_blank" rel="noopener">HowManyTradingDays</a> · <a href="https://www.earningswhispers.com/calweek/20261123" target="_blank" rel="noopener">Earnings Whispers, week of Nov 23</a> · <a href="https://www.openingbelldailynews.com/p/stock-market-week-ahead-retail-earnings-nov-14-2026" target="_blank" rel="noopener">Opening Bell Daily, Nov 16–20</a> · <a href="https://nexusresearchreports.substack.com/p/nexus-retail-morning-note-d5f" target="_blank" rel="noopener">NEXUS Retail Morning Note</a>. EPS and revenue estimates: TheStreet, Kiplinger, Investing.com.</div>
+            <div id="ec-sources">Calendar sources: <a href="https://howmanytradingdays.com/earnings" target="_blank" rel="noopener">HowManyTradingDays</a> · <a href="https://www.earningswhispers.com/calweek/20261123" target="_blank" rel="noopener">Earnings Whispers, week of Nov 23</a> · <a href="https://www.openingbelldailynews.com/p/stock-market-week-ahead-retail-earnings-nov-14-2026" target="_blank" rel="noopener">Opening Bell Daily, Nov 16–20</a> · <a href="https://nexusresearchreports.substack.com/p/nexus-retail-morning-note-d5f" target="_blank" rel="noopener">NEXUS Retail Morning Note</a>. EPS and revenue estimates: TheStreet, Kiplinger, Investing.com.</div>
           </section>
         </div>
       </div>
@@ -6963,7 +6964,7 @@ const NEWS = [
           if (cls === "ec-pos") { const h = document.createElement("div"); h.className = "ec-hint"; h.textContent = "Decide before the report: hold through it, trim, or hedge. Gaps can run past your stop."; d.appendChild(h); }
           box.appendChild(d);
         });
-        if (!any) { const d = document.createElement("div"); d.className = "ec-hint"; d.textContent = (WL.size ? "None of your watchlist names or open positions report Nov 18–27." : "No watchlist names or open positions to check yet."); box.appendChild(d); }
+        if (!any) { const d = document.createElement("div"); d.className = "ec-hint"; d.textContent = (WL.size ? "None of your watchlist names or open positions report " + rangeLabel() + "." : "No watchlist names or open positions to check yet."); box.appendChild(d); }
       }
       function visible(r) {
         if (query) return r.tk.includes(query);
@@ -6990,7 +6991,7 @@ const NEWS = [
       function band(day, ses) {
         const box = document.createElement("div");
         box.className = "ec-chips " + (ses==="B"?"ec-bmo":"ec-amc");
-        const rows = R.filter(r => r.day===day && (r.ses===ses || (ses==="A" && r.ses==="U")));
+        const rows = R.filter(r => r.day===day && r.ses===ses);
         rows.sort((a,b) => (KEY.has(b.tk)-KEY.has(a.tk)) || (WL.has(b.tk)-WL.has(a.tk)));
         let shown = 0;
         rows.forEach(r => { if (visible(r)) { box.appendChild(chip(r)); shown++; } });
@@ -7002,6 +7003,7 @@ const NEWS = [
       function renderCal() {
         const cal = document.getElementById("ec-cal"); cal.innerHTML = "";
         const cell = (cls, child) => { const d = document.createElement("div"); d.className = cls; if (child) d.appendChild(child); cal.appendChild(d); return d; };
+        cal.style.gridTemplateColumns = "110px repeat(" + DAYS.length + ", minmax(150px,1fr))"; cal.style.minWidth = (110 + 150 * DAYS.length) + "px";
         const c0 = cell("ec-rowlab"); c0.innerHTML = "<b>Session</b>";
         DAYS.forEach((d,i) => {
           const h = cell("ec-dayhead" + (d.id===NOW.date?" ec-today":"") + (i===DAYS.length-1?" ec-lastcol":""));
@@ -7015,7 +7017,7 @@ const NEWS = [
           (MACRO[d.id]||[]).forEach(ev => { const e = document.createElement("div"); e.className = "ec-ev ec-" + ev.lv; e.innerHTML = '<span class="ec-t"></span><span class="ec-x"></span>'; e.querySelector(".ec-t").textContent = ev.t ? ev.t+" PT" : ""; e.querySelector(".ec-x").textContent = ev.e; box.appendChild(e); });
           cell(i===DAYS.length-1?"ec-lastcol":"", box);
         });
-        [["B","Before open","by 6:30 AM PT"],["A","After close","after 1:00 PM PT"]].forEach(([ses,lab,sub]) => {
+        [["B","Before open","by 6:30 AM PT"],["A","After close","after 1:00 PM PT"]].concat(R.some(r => r.ses==="U") ? [["U","Time not announced","no session given"]] : []).forEach(([ses,lab,sub]) => {
           const l = cell("ec-rowlab"); l.innerHTML = `<b>${lab}</b>${sub}`;
           DAYS.forEach((d,i) => {
             const cls = (d.closed?"ec-closedcell ":"") + (i===DAYS.length-1?"ec-lastcol":"");
@@ -7031,11 +7033,11 @@ const NEWS = [
         const order = r => r.day + (r.ses==="B"?"0":"1");
         const nextKey = [...keyUp].sort((a,b) => order(a)<order(b)?-1:1)[0];
         const tiles = [
-          {k:"Reports, Nov 18–27", v:R.length, s:`${upcoming.length} still to come`},
+          {k:"Reports, " + rangeLabel(), v:R.length, s:`${upcoming.length} still to come`},
           {k:"Key names still to report", v:keyUp.length, s: nextKey ? `Next: ${nextKey.tk} (${dayOf(nextKey.day).d} ${nextKey.ses==="B"?"before open":"after close"})` : "None left"},
           {k:"Your watchlist & positions", v: WL.size ? `${wlUp.length} reporting` : "—", s: WL.size ? (wlUp.length ? [...new Set(wlUp.map(r => r.tk))].join(", ") : "None of your names report") : "Add names in Watchlist", alert: wlUp.length>0},
-          {k:"Biggest macro risk", v:"Wed Nov 25", s:"PCE + GDP 5:30 AM PT, then a closed market Thursday", alert:true}
         ];
+        const mr = nextMacroRisk(); if (mr) tiles.push({k:"Next big macro event", v:mr.v, s:mr.s, alert:true});
         s.innerHTML = "";
         tiles.forEach(t => { const d = document.createElement("div"); d.className = "ec-tile" + (t.alert?" ec-alert":""); d.innerHTML = '<div class="ec-k"></div><div class="ec-v"></div><div class="ec-s"></div>'; d.querySelector(".ec-k").textContent = t.k; d.querySelector(".ec-v").textContent = t.v; d.querySelector(".ec-s").textContent = t.s; s.appendChild(d); });
       }
@@ -7046,7 +7048,7 @@ const NEWS = [
         const onWl = (() => { try { return getWatchlist().some(w => w.ticker === r.tk); } catch (e) { return false; } })();
         const est = [inf.eps != null ? `EPS est. <b>$${Number(inf.eps).toFixed(2)}</b>` : "", inf.rev ? `Revenue est. <b>${inf.rev}</b>` : "", inf.cap ? `Mkt cap $${inf.cap}B` : ""].filter(Boolean).join(" · ");
         const el = document.createElement("div"); el.className = "ec-det" + (inf.flag==="material" ? " ec-hot" : "");
-        el.innerHTML = `<div class="ec-big"></div><div class="ec-line"></div>${est ? '<div class="ec-est"></div>' : ""}${inf.news ? '<div class="ec-note"></div>' : '<div class="ec-hint">No estimates or notes on file for this name. Check its investor-relations page.</div>'}<div class="ec-acts"></div>`;
+        el.innerHTML = `<div class="ec-big"></div><div class="ec-line"></div>${est ? '<div class="ec-est"></div>' : ""}${inf.news ? '<div class="ec-note"></div>' : '<div class="ec-hint">No analyst notes on file for this name. Check its investor-relations page.</div>'}<div class="ec-acts"></div>`;
         el.querySelector(".ec-big").textContent = `${r.tk} · ${nm}`;
         el.querySelector(".ec-line").textContent = `${d.d} ${d.dt} · ${SES[r.ses]} · ${ST[r.st]}${reported(r) ? " · Reported" : ""}`;
         if (est) el.querySelector(".ec-est").innerHTML = est;
@@ -7066,8 +7068,63 @@ const NEWS = [
           comment: "Earnings " + d.d + " " + d.dt + " " + (r.ses==="B" ? "before open" : r.ses==="A" ? "after close" : "(time TBD)") + (inf.eps != null ? " · EPS est $" + Number(inf.eps).toFixed(2) : "") });
         saveWatchlist(list); renderWatchlist(); render();
       }
+      // ---------- weekly feed (data/earnings.json, written by the "Refresh Earnings Calendar" GitHub Action) ----------
+      const HOL = {"2026-11-26":"closed","2026-11-27":"half","2026-12-24":"half","2026-12-25":"closed","2027-01-01":"closed","2027-01-18":"closed","2027-02-15":"closed"};
+      const WD = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"], MO = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+      let live = false, newsOk = true, lastLoad = 0;
+      function rangeLabel() {
+        if (!DAYS.length) return "";
+        const a = DAYS[0].dt.split(" "), b = DAYS[DAYS.length-1].dt.split(" ");
+        return a[0] === b[0] ? a[0] + " " + a[1] + "–" + b[1] : DAYS[0].dt + "–" + DAYS[DAYS.length-1].dt;
+      }
+      function fmtRev(n) { return n >= 1e9 ? "$" + (n/1e9).toFixed(n >= 1e10 ? 1 : 2).replace(/\.?0+$/, "") + "B" : n >= 1e6 ? "$" + Math.round(n/1e6) + "M" : ""; }
+      function nextMacroRisk() {
+        for (const d of DAYS) { if (d.id < NOW.date || d.closed) continue; const ev = (MACRO[d.id] || []).find(e => e.lv === "hi"); if (ev) return { v: d.d + " " + d.dt, s: (ev.t ? ev.t + " PT · " : "") + ev.e }; }
+        return null;
+      }
+      function setBanner(msg, warn) { const b = document.getElementById("ec-banner"); if (!b) return; b.style.display = msg ? "block" : "none"; b.textContent = msg || ""; b.style.color = warn ? "#f59e0b" : ""; }
+      function applyFeed(f) {
+        DAYS.length = 0; R.length = 0;
+        for (let t = new Date(f.from + "T12:00:00Z"); t.toISOString().slice(0,10) <= f.to; t.setUTCDate(t.getUTCDate() + 1)) {
+          const w = t.getUTCDay(); if (w === 0 || w === 6) continue;
+          const id = t.toISOString().slice(0,10), o = { id, d: WD[w], dt: MO[t.getUTCMonth()] + " " + t.getUTCDate() };
+          if (HOL[id] === "closed") o.closed = true; else if (HOL[id] === "half") o.half = true;
+          DAYS.push(o);
+        }
+        Object.keys(INFO).forEach(k => delete INFO[k]);
+        f.rows.forEach(r => {
+          if (!DAYS.some(d => d.id === r.d)) return;
+          R.push({ day: r.d, ses: r.t === "B" || r.t === "A" ? r.t : "U", tk: r.s, st: "E" });
+          if (r.k) KEY.add(r.s);
+          INFO[r.s] = { eps: r.e != null ? r.e : null, rev: r.r ? fmtRev(r.r) : "", cap: null, news: "", flag: "" };
+        });
+        live = true; newsOk = f.from <= "2026-11-27";
+      }
+      async function loadFeed(force) {
+        if (!force && Date.now() - lastLoad < 10*60*1000) return;
+        lastLoad = Date.now();
+        try {
+          const res = await fetch("./data/earnings.json?t=" + Date.now(), { cache: "no-store" });
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          const f = await res.json();
+          if (!f || !f.from || !f.to || !Array.isArray(f.rows) || !f.rows.length) throw new Error("empty file");
+          applyFeed(f);
+          const when = new Date(f.generatedAt), ageD = (Date.now() - when.getTime()) / 864e5;
+          const so = document.getElementById("ec-sources"); if (so) so.textContent = "Calendar and estimates: " + String(f.source || "weekly feed").split(" /")[0] + ", refreshed Mondays and Wednesdays.";
+          document.getElementById("ec-title").textContent = "Earnings Calendar, " + rangeLabel();
+          document.getElementById("ec-asof").textContent = "Updated " + when.toLocaleString() + " from " + String(f.source || "feed").split(" /")[0] + " · times in PT";
+          setBanner(ageD > 8 ? "This calendar is " + Math.floor(ageD) + " days old. The Monday/Wednesday GitHub run may have failed; check the Actions tab." : (f.hasTiming ? "Weekly feed. Dates are unconfirmed, so check the company’s IR page before holding through a report." : "Weekly feed with dates and estimates only. This source gave no before-open/after-close timing, so names sit in the “Time not announced” row. Only " + f.rows.length + " names came back; the free FMP plan covers few companies. Add a Finnhub key for the full calendar."), ageD > 8 || (!f.hasTiming && f.rows.length < 60));
+        } catch (e) {
+          if (!live) {
+            const stale = NOW.date > "2026-11-27";
+            setBanner(stale ? "Showing the static Nov 18–27 snapshot, which is out of date. The weekly feed file (data/earnings.json) was not found (" + e.message + "). Add the Refresh Earnings Calendar workflow and run it once from GitHub Actions." : "", true);
+          }
+        }
+        renderNews(); render();
+      }
       function renderNews() {
         const n = document.getElementById("ec-news"); n.innerHTML = "";
+        if (!newsOk) { n.innerHTML = '<div class="ec-hint">Material news is hand-written and was last updated Nov 18, so it is hidden for this week. Ask me to refresh it.</div>'; return; }
         NEWS.forEach(x => {
           const c = document.createElement("article"); c.className = "ec-card";
           c.innerHTML = `<div class="ec-top"><span class="ec-pill ec-${x.lv}">${{hi:"High impact",md:"Watch",lo:"Note"}[x.lv]}</span><span class="ec-cat"></span></div><h3></h3><p></p><div class="ec-why"></div><a target="_blank" rel="noopener"></a>`;
@@ -7086,7 +7143,8 @@ const NEWS = [
       document.getElementById("ec-f-mine").onclick = () => { mode = "mine"; try { localStorage.setItem("tt-earnings-mode", mode); } catch (e) {} render(); };
       document.getElementById("ec-q").addEventListener("input", e => { query = e.target.value.trim().toUpperCase(); render(); });
       renderNews();
-      window.renderEarnings = render;
+      window.renderEarnings = function () { render(); loadFeed(false); };
+      loadFeed(true);
       window.ecUpcoming = function (ticker) {
         NOW = nowET();
         const r = R.filter(x => x.tk === ticker && !reported(x)).sort((a, b) => a.day.localeCompare(b.day))[0];
