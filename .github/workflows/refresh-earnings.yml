@@ -25,6 +25,7 @@ jobs:
           node-version: '20'
       - name: Fetch earnings calendar
         env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
           FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
         run: node scripts/fetch-earnings.mjs
       - name: Commit updated data (only if it changed)
