@@ -4757,5 +4757,95 @@
     "industry": "Asset Management - Leveraged",
     "mktCap": 119458427,
     "float": null
+  },
+  "COGT": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "mktCap": 4558642800,
+    "float": null
+  },
+  "SENS": {
+    "sector": "Healthcare",
+    "industry": "Medical - Devices",
+    "mktCap": 661748440,
+    "float": null
+  },
+  "SPWR": {
+    "sector": "Energy",
+    "industry": "Solar",
+    "mktCap": 49385028,
+    "float": null
+  },
+  "CIGL": {
+    "sector": "Industrials",
+    "industry": "Specialty Business Services",
+    "mktCap": 79516982,
+    "float": null
+  },
+  "NXTC": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "mktCap": 29534679,
+    "float": null
+  },
+  "RYDE": {
+    "sector": "Technology",
+    "industry": "Software - Application",
+    "mktCap": 27801388,
+    "float": null
+  },
+  "RC": {
+    "sector": "Real Estate",
+    "industry": "REIT - Mortgage",
+    "mktCap": 86712252,
+    "float": null
+  },
+  "SCIRX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 11872600739,
+    "float": null
+  },
+  "SLMCX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 19137691393,
+    "float": null
+  },
+  "SCMIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 19241429392,
+    "float": null
+  },
+  "CCIZX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 19248682594,
+    "float": null
+  },
+  "APGAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 9854574926,
+    "float": null
+  },
+  "SMDS": {
+    "sector": "Consumer Cyclical",
+    "industry": "Packaging & Containers",
+    "mktCap": 10989000000,
+    "float": null
+  },
+  "SPYM": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 156839919874,
+    "float": null
+  },
+  "ELRY": {
+    "sector": "Industrials",
+    "industry": "Airlines, Airports & Air Services",
+    "mktCap": 541013606,
+    "float": null
   }
 }

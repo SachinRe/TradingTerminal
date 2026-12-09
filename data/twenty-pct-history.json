@@ -7027,5 +7027,172 @@
         "mktCap": 268288
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "up": [
+      {
+        "ticker": "RPGL",
+        "price": 15.99,
+        "changePct": 52.14,
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "mktCap": 889348
+      },
+      {
+        "ticker": "SPWR",
+        "price": 5.28,
+        "changePct": 47.49,
+        "sector": "Energy",
+        "industry": "Solar",
+        "mktCap": 49385028
+      },
+      {
+        "ticker": "CIGL",
+        "price": 5.26,
+        "changePct": 35.57,
+        "sector": "Industrials",
+        "industry": "Specialty Business Services",
+        "mktCap": 79516982
+      },
+      {
+        "ticker": "SENS",
+        "price": 12.08,
+        "changePct": 27.16,
+        "sector": "Healthcare",
+        "industry": "Medical - Devices",
+        "mktCap": 661748440
+      },
+      {
+        "ticker": "RC",
+        "price": 5.45,
+        "changePct": 22.47,
+        "sector": "Real Estate",
+        "industry": "REIT - Mortgage",
+        "mktCap": 86712252
+      },
+      {
+        "ticker": "APPX",
+        "price": 20.28,
+        "changePct": 22.39,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 8938635
+      },
+      {
+        "ticker": "EZGO",
+        "price": 6.38,
+        "changePct": 21.52,
+        "sector": "Consumer Cyclical",
+        "industry": "Auto - Recreational Vehicles",
+        "mktCap": 1230793
+      },
+      {
+        "ticker": "FRHC",
+        "price": 172.6,
+        "changePct": 20.68,
+        "sector": "Financial Services",
+        "industry": "Financial - Conglomerates",
+        "mktCap": 8359065931
+      }
+    ],
+    "down": [
+      {
+        "ticker": "FVN",
+        "price": 10,
+        "changePct": -57.81,
+        "sector": "Financial Services",
+        "industry": "Shell Companies",
+        "mktCap": 60389720
+      },
+      {
+        "ticker": "TANH",
+        "price": 17.5,
+        "changePct": -43.91,
+        "sector": "Consumer Defensive",
+        "industry": "Household & Personal Products",
+        "mktCap": 10048072
+      },
+      {
+        "ticker": "AGXI",
+        "price": 75,
+        "changePct": -42.31,
+        "sector": "Financial Services",
+        "industry": "Financial - Conglomerates",
+        "mktCap": 1090449328
+      },
+      {
+        "ticker": "COGT",
+        "price": 26.2,
+        "changePct": -31.89,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 4558642800
+      },
+      {
+        "ticker": "RYDE",
+        "price": 27.7923,
+        "changePct": -28.63,
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "mktCap": 27801388
+      },
+      {
+        "ticker": "SCIRX",
+        "price": 136.48,
+        "changePct": -26.92,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 11872600739
+      },
+      {
+        "ticker": "SLMCX",
+        "price": 155.14,
+        "changePct": -26.74,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 19137691393
+      },
+      {
+        "ticker": "SCMIX",
+        "price": 191.24,
+        "changePct": -26.34,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 19241429392
+      },
+      {
+        "ticker": "CCIZX",
+        "price": 189.33,
+        "changePct": -26.32,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 19248682594
+      },
+      {
+        "ticker": "ELRY",
+        "price": 5.13,
+        "changePct": -26.19,
+        "sector": "Industrials",
+        "industry": "Airlines, Airports & Air Services",
+        "mktCap": 541013606
+      },
+      {
+        "ticker": "NXTC",
+        "price": 6.45,
+        "changePct": -25.61,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 29534679
+      },
+      {
+        "ticker": "APGAX",
+        "price": 71.75,
+        "changePct": -23.32,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 9854574926
+      }
+    ]
   }
 ]

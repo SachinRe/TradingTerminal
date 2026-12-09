@@ -1297,5 +1297,19 @@
     "finvizFloat": null,
     "success": true,
     "fetchedAt": "2026-12-04T21:43:12.087Z"
+  },
+  "COGT": {
+    "shortInterestPct": "11.16%",
+    "daysToCover": 6.29,
+    "finvizFloat": 156250000,
+    "success": true,
+    "fetchedAt": "2026-12-09T13:02:19.050Z"
+  },
+  "SENS": {
+    "shortInterestPct": "9.66%",
+    "daysToCover": 5.4,
+    "finvizFloat": 48250000,
+    "success": true,
+    "fetchedAt": "2026-12-09T13:02:19.646Z"
   }
 }
