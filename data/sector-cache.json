@@ -4847,5 +4847,125 @@
     "industry": "Airlines, Airports & Air Services",
     "mktCap": 541013606,
     "float": null
+  },
+  "AIIO": {
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "mktCap": 8398986,
+    "float": null
+  },
+  "PED": {
+    "sector": "Energy",
+    "industry": "Oil & Gas Exploration & Production",
+    "mktCap": 165239699,
+    "float": null
+  },
+  "MEI": {
+    "sector": "Technology",
+    "industry": "Hardware, Equipment & Parts",
+    "mktCap": 194622246,
+    "float": null
+  },
+  "APLM": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "mktCap": 61214265,
+    "float": null
+  },
+  "SHPU": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Leveraged",
+    "mktCap": 11154938,
+    "float": null
+  },
+  "RGCO": {
+    "sector": "Utilities",
+    "industry": "Regulated Gas",
+    "mktCap": 264877592,
+    "float": null
+  },
+  "WHG": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 150851583,
+    "float": null
+  },
+  "FFTT": {
+    "sector": "Industrials",
+    "industry": "Engineering & Construction",
+    "mktCap": 21817395,
+    "float": null
+  },
+  "AALG": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Leveraged",
+    "mktCap": 1881600,
+    "float": null
+  },
+  "NSCCX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 181087130,
+    "float": null
+  },
+  "DGLCX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Global",
+    "mktCap": 214834238,
+    "float": null
+  },
+  "DGLAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Global",
+    "mktCap": 232596883,
+    "float": null
+  },
+  "DGLRX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 235579714,
+    "float": null
+  },
+  "TILRX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 3475930212,
+    "float": null
+  },
+  "TIRTX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 3482825572,
+    "float": null
+  },
+  "TILPX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 3498264824,
+    "float": null
+  },
+  "TILHX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 3498264824,
+    "float": null
+  },
+  "TRPSX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 3671979417,
+    "float": null
+  },
+  "JOUT": {
+    "sector": "Consumer Cyclical",
+    "industry": "Leisure",
+    "mktCap": 281684203,
+    "float": null
+  },
+  "TRSCX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 3719201914,
+    "float": null
   }
 }

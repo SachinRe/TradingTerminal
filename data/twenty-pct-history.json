@@ -7194,5 +7194,292 @@
         "mktCap": 9854574926
       }
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "up": [
+      {
+        "ticker": "TANH",
+        "price": 45.3,
+        "changePct": 60.47,
+        "sector": "Consumer Defensive",
+        "industry": "Household & Personal Products",
+        "mktCap": 10048072
+      },
+      {
+        "ticker": "FISN",
+        "price": 5.1,
+        "changePct": 51.79,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "AIIO",
+        "price": 10.63,
+        "changePct": 46.82,
+        "sector": "Technology",
+        "industry": "Software - Infrastructure",
+        "mktCap": 8398986
+      },
+      {
+        "ticker": "AUC",
+        "price": 5.88,
+        "changePct": 37.38,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 94883032
+      },
+      {
+        "ticker": "PED",
+        "price": 12.44,
+        "changePct": 29.99,
+        "sector": "Energy",
+        "industry": "Oil & Gas Exploration & Production",
+        "mktCap": 165239699
+      },
+      {
+        "ticker": "RPGL",
+        "price": 20.81,
+        "changePct": 29.98,
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "mktCap": 889348
+      },
+      {
+        "ticker": "MEI",
+        "price": 5.46,
+        "changePct": 26.1,
+        "sector": "Technology",
+        "industry": "Hardware, Equipment & Parts",
+        "mktCap": 194622246
+      },
+      {
+        "ticker": "APLM",
+        "price": 21,
+        "changePct": 25.52,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 61214265
+      },
+      {
+        "ticker": "SMID",
+        "price": 27.8,
+        "changePct": 22.49,
+        "sector": "Basic Materials",
+        "industry": "Construction Materials",
+        "mktCap": 101954604
+      },
+      {
+        "ticker": "ARL",
+        "price": 24.05,
+        "changePct": 22.08,
+        "sector": "Real Estate",
+        "industry": "Real Estate - Services",
+        "mktCap": 310926000
+      },
+      {
+        "ticker": "MGRT",
+        "price": 170.61,
+        "changePct": 21.86,
+        "sector": "Technology",
+        "industry": "Information Technology Services",
+        "mktCap": 1560608500
+      },
+      {
+        "ticker": "SHPU",
+        "price": 17.8479,
+        "changePct": 20.64,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 11154938
+      },
+      {
+        "ticker": "RGCO",
+        "price": 25.36,
+        "changePct": 20.19,
+        "sector": "Utilities",
+        "industry": "Regulated Gas",
+        "mktCap": 264877592
+      },
+      {
+        "ticker": "WHG",
+        "price": 15.85,
+        "changePct": 20.08,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 150851583
+      }
+    ],
+    "down": [
+      {
+        "ticker": "NSCCX",
+        "price": 25.77,
+        "changePct": -36.88,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 181087130
+      },
+      {
+        "ticker": "AGXI",
+        "price": 21.74,
+        "changePct": -36.06,
+        "sector": "Financial Services",
+        "industry": "Financial - Conglomerates",
+        "mktCap": 1090449328
+      },
+      {
+        "ticker": "DGLCX",
+        "price": 9.14,
+        "changePct": -35.22,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Global",
+        "mktCap": 214834238
+      },
+      {
+        "ticker": "DGLAX",
+        "price": 11.63,
+        "changePct": -29.9,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Global",
+        "mktCap": 232596883
+      },
+      {
+        "ticker": "DGLRX",
+        "price": 12.22,
+        "changePct": -28.99,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 235579714
+      },
+      {
+        "ticker": "TILRX",
+        "price": 18.17,
+        "changePct": -28.61,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 3475930212
+      },
+      {
+        "ticker": "TIRTX",
+        "price": 18.31,
+        "changePct": -28.48,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 3482825572
+      },
+      {
+        "ticker": "TILPX",
+        "price": 18.6,
+        "changePct": -28.16,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 3498264824
+      },
+      {
+        "ticker": "TILHX",
+        "price": 18.6,
+        "changePct": -28.16,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 3498264824
+      },
+      {
+        "ticker": "TRPSX",
+        "price": 21.18,
+        "changePct": -27.91,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 3671979417
+      },
+      {
+        "ticker": "JOUT",
+        "price": 30.375,
+        "changePct": -27.8,
+        "sector": "Consumer Cyclical",
+        "industry": "Leisure",
+        "mktCap": 281684203
+      },
+      {
+        "ticker": "TRSCX",
+        "price": 22.09,
+        "changePct": -27,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 3719201914
+      },
+      {
+        "ticker": "NSCRX",
+        "price": 41.91,
+        "changePct": -26.56,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "MMECX",
+        "price": 20.06,
+        "changePct": -26.39,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "NSCFX",
+        "price": 43.26,
+        "changePct": -25.96,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "FTQGX",
+        "price": 30.34,
+        "changePct": -23.83,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "IREG",
+        "price": 6.4,
+        "changePct": -23.81,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 268288
+      },
+      {
+        "ticker": "PLCIX",
+        "price": 43.92,
+        "changePct": -23.24,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "SCUVX",
+        "price": 23.85,
+        "changePct": -22.79,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "RH",
+        "price": 64.46,
+        "changePct": -22.61,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "TCLCX",
+        "price": 19.79,
+        "changePct": -22.36,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      }
+    ]
   }
 ]

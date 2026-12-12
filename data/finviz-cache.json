@@ -154,11 +154,11 @@
     "fetchedAt": "2026-09-24T13:04:50.313Z"
   },
   "META": {
-    "shortInterestPct": "3.42%",
-    "daysToCover": 3.64,
+    "shortInterestPct": "2.68%",
+    "daysToCover": 2.93,
     "finvizFloat": 2210000000,
     "success": true,
-    "fetchedAt": "2026-11-22T18:25:08.593Z"
+    "fetchedAt": "2026-12-12T11:49:52.682Z"
   },
   "P": {
     "shortInterestPct": "2.41%",
@@ -755,11 +755,11 @@
     "fetchedAt": "2026-11-02T21:55:00.916Z"
   },
   "XOM": {
-    "shortInterestPct": "1.12%",
-    "daysToCover": 3.33,
+    "shortInterestPct": "1.06%",
+    "daysToCover": 3.21,
     "finvizFloat": 4070000000.0000005,
     "success": true,
-    "fetchedAt": "2026-11-19T14:08:38.912Z"
+    "fetchedAt": "2026-12-12T11:49:53.331Z"
   },
   "OFRM": {
     "shortInterestPct": "27.71%",
