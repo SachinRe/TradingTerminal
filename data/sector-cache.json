@@ -903,7 +903,8 @@
   "BRVE": {
     "sector": "Healthcare",
     "industry": "Biotechnology",
-    "mktCap": 1767734007
+    "mktCap": 2420566230,
+    "float": null
   },
   "WBD": {
     "sector": "Communication Services",
@@ -4966,6 +4967,120 @@
     "sector": "Financial Services",
     "industry": "Asset Management",
     "mktCap": 3719201914,
+    "float": null
+  },
+  "LIVE": {
+    "sector": "Consumer Cyclical",
+    "industry": "Home Improvement",
+    "mktCap": 19456791,
+    "float": null
+  },
+  "DGNX": {
+    "sector": "Technology",
+    "industry": "Software - Application",
+    "mktCap": 3768008,
+    "float": null
+  },
+  "PSQL": {
+    "sector": "Technology",
+    "industry": "Computer Hardware",
+    "mktCap": 1324712626,
+    "float": null
+  },
+  "TMCI": {
+    "sector": "Healthcare",
+    "industry": "Medical - Devices",
+    "mktCap": 358610996,
+    "float": null
+  },
+  "LIMN": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "mktCap": 6749826,
+    "float": null
+  },
+  "DMRA": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "mktCap": 1979712306,
+    "float": null
+  },
+  "IQMX": {
+    "sector": "Technology",
+    "industry": "Computer Hardware",
+    "mktCap": 2131832453,
+    "float": null
+  },
+  "DEMAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 5584830566,
+    "float": null
+  },
+  "BIAWX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 3873633474,
+    "float": null
+  },
+  "BAWAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 3852990470,
+    "float": null
+  },
+  "BAFWX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 3877962036,
+    "float": null
+  },
+  "ODVIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 23428716520,
+    "float": null
+  },
+  "GTTMX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 22776653,
+    "float": null
+  },
+  "BAGAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 192276413,
+    "float": null
+  },
+  "BIAGX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 192394602,
+    "float": null
+  },
+  "DVLRX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 2275133750,
+    "float": null
+  },
+  "DEVLX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 2304948187,
+    "float": null
+  },
+  "GTLIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 326898929,
+    "float": null
+  },
+  "PGROX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 641787033,
     "float": null
   }
 }

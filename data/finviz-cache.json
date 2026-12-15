@@ -656,11 +656,11 @@
     "fetchedAt": "2026-10-29T17:25:35.370Z"
   },
   "BA": {
-    "shortInterestPct": "2.22%",
-    "daysToCover": 2.18,
+    "shortInterestPct": "2.48%",
+    "daysToCover": 2.23,
     "finvizFloat": 791590000,
     "success": true,
-    "fetchedAt": "2026-11-16T21:55:35.910Z"
+    "fetchedAt": "2026-12-15T13:27:38.472Z"
   },
   "MA": {
     "shortInterestPct": "0.87%",

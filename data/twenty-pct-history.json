@@ -7481,5 +7481,244 @@
         "mktCap": null
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "up": [
+      {
+        "ticker": "RPGL",
+        "price": 41.345,
+        "changePct": 98.68,
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "mktCap": 889348
+      },
+      {
+        "ticker": "BVC",
+        "price": 6.78,
+        "changePct": 38.37,
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "mktCap": 1906800000
+      },
+      {
+        "ticker": "AIOK",
+        "price": 7.65,
+        "changePct": 38.09,
+        "sector": "Industrials",
+        "industry": "Marine Shipping",
+        "mktCap": 28273850
+      },
+      {
+        "ticker": "VOGX",
+        "price": 14.71,
+        "changePct": 32.64,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 320942240
+      },
+      {
+        "ticker": "LIVE",
+        "price": 6.3343,
+        "changePct": 31.96,
+        "sector": "Consumer Cyclical",
+        "industry": "Home Improvement",
+        "mktCap": 19456791
+      },
+      {
+        "ticker": "PSQL",
+        "price": 6.24,
+        "changePct": 29.73,
+        "sector": "Technology",
+        "industry": "Computer Hardware",
+        "mktCap": 1324712626
+      },
+      {
+        "ticker": "TMCI",
+        "price": 5.47,
+        "changePct": 28.71,
+        "sector": "Healthcare",
+        "industry": "Medical - Devices",
+        "mktCap": 358610996
+      },
+      {
+        "ticker": "LIMN",
+        "price": 5.025,
+        "changePct": 28.68,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 6749826
+      },
+      {
+        "ticker": "BRVE",
+        "price": 34.26,
+        "changePct": 24.45,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 2420566230
+      },
+      {
+        "ticker": "FFTT",
+        "price": 6.5,
+        "changePct": 24.05,
+        "sector": "Industrials",
+        "industry": "Engineering & Construction",
+        "mktCap": 21817395
+      },
+      {
+        "ticker": "DMRA",
+        "price": 31.98,
+        "changePct": 22.81,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 1979712306
+      },
+      {
+        "ticker": "IRLA",
+        "price": 59.01,
+        "changePct": 21.65,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 35271641
+      },
+      {
+        "ticker": "IQMX",
+        "price": 11.25,
+        "changePct": 20.19,
+        "sector": "Technology",
+        "industry": "Computer Hardware",
+        "mktCap": 2131832453
+      }
+    ],
+    "down": [
+      {
+        "ticker": "DEMAX",
+        "price": 28.15,
+        "changePct": -38.79,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 5584830566
+      },
+      {
+        "ticker": "BIAWX",
+        "price": 29.71,
+        "changePct": -34.7,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 3873633474
+      },
+      {
+        "ticker": "BAWAX",
+        "price": 28.29,
+        "changePct": -34.7,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 3852990470
+      },
+      {
+        "ticker": "BAFWX",
+        "price": 30.62,
+        "changePct": -34.68,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 3877962036
+      },
+      {
+        "ticker": "AGXI",
+        "price": 14.5,
+        "changePct": -33.3,
+        "sector": "Financial Services",
+        "industry": "Financial - Conglomerates",
+        "mktCap": 1090449328
+      },
+      {
+        "ticker": "DGNX",
+        "price": 7.5,
+        "changePct": -31.82,
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "mktCap": 3768008
+      },
+      {
+        "ticker": "ODVIX",
+        "price": 25.2,
+        "changePct": -31.45,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 23428716520
+      },
+      {
+        "ticker": "GTTMX",
+        "price": 13.79,
+        "changePct": -30.81,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 22776653
+      },
+      {
+        "ticker": "USGG",
+        "price": 8.84,
+        "changePct": -30.46,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 10845972
+      },
+      {
+        "ticker": "BAGAX",
+        "price": 5.49,
+        "changePct": -30.06,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 192276413
+      },
+      {
+        "ticker": "BIAGX",
+        "price": 6.76,
+        "changePct": -30.02,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 192394602
+      },
+      {
+        "ticker": "DVLRX",
+        "price": 47.08,
+        "changePct": -24.6,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 2275133750
+      },
+      {
+        "ticker": "DEVLX",
+        "price": 50.34,
+        "changePct": -23.61,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 2304948187
+      },
+      {
+        "ticker": "GTLIX",
+        "price": 17.9,
+        "changePct": -22.74,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 326898929
+      },
+      {
+        "ticker": "PGROX",
+        "price": 47.59,
+        "changePct": -22.74,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 641787033
+      },
+      {
+        "ticker": "GTLOX",
+        "price": 17.92,
+        "changePct": -22.69,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      }
+    ]
   }
 ]
