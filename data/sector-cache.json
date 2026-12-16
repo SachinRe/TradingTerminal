@@ -349,7 +349,8 @@
   "XENE": {
     "sector": "Healthcare",
     "industry": "Biotechnology",
-    "mktCap": 3944923136
+    "mktCap": 5195329242,
+    "float": null
   },
   "CONL": {
     "sector": "Financial Services",
@@ -5081,6 +5082,120 @@
     "sector": "Financial Services",
     "industry": "Asset Management",
     "mktCap": 641787033,
+    "float": null
+  },
+  "MB": {
+    "sector": "Consumer Cyclical",
+    "industry": "Restaurants",
+    "mktCap": 90235300,
+    "float": null
+  },
+  "GVAI": {
+    "sector": "Financial Services",
+    "industry": "Financial - Conglomerates",
+    "mktCap": 47194000,
+    "float": null
+  },
+  "TSNIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 9655898470,
+    "float": null
+  },
+  "TILCX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 4212215473,
+    "float": null
+  },
+  "VCMDX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 2427870669,
+    "float": null
+  },
+  "VWUSX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 38391356530,
+    "float": null
+  },
+  "VWUAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 38391891962,
+    "float": null
+  },
+  "FRSX": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto - Parts",
+    "mktCap": 2801900,
+    "float": null
+  },
+  "TRLGX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 34041194084,
+    "float": null
+  },
+  "TRGOX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 17266840727,
+    "float": null
+  },
+  "ALKS": {
+    "sector": "Healthcare",
+    "industry": "Drug Manufacturers - Specialty & Generic",
+    "mktCap": 11411836801,
+    "float": null
+  },
+  "ETRA": {
+    "sector": "Healthcare",
+    "industry": "Medical - Pharmaceuticals",
+    "mktCap": 231640500,
+    "float": null
+  },
+  "ARAY": {
+    "sector": "Healthcare",
+    "industry": "Medical - Devices",
+    "mktCap": 16080000,
+    "float": null
+  },
+  "CLYD": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "mktCap": 24458762,
+    "float": null
+  },
+  "FRVO": {
+    "sector": "Utilities",
+    "industry": "Renewable Utilities",
+    "mktCap": 4876322452,
+    "float": null
+  },
+  "BMDSX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 533820705,
+    "float": null
+  },
+  "PHSKX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 262287642,
+    "float": null
+  },
+  "BMDIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 591819130,
+    "float": null
+  },
+  "VRMGX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 286623108,
     "float": null
   }
 }

@@ -119,18 +119,18 @@
     "fetchedAt": "2026-11-16T21:55:32.122Z"
   },
   "ORCL": {
-    "shortInterestPct": "2.74%",
-    "daysToCover": 1.49,
+    "shortInterestPct": "2.68%",
+    "daysToCover": 1.42,
     "finvizFloat": 1910000000,
     "success": true,
-    "fetchedAt": "2026-12-04T13:52:26.125Z"
+    "fetchedAt": "2026-12-16T21:54:32.175Z"
   },
   "AVGO": {
-    "shortInterestPct": "1.23%",
-    "daysToCover": 2.12,
+    "shortInterestPct": "1.29%",
+    "daysToCover": 2.2,
     "finvizFloat": 4680000000,
     "success": true,
-    "fetchedAt": "2026-12-02T11:57:48.503Z"
+    "fetchedAt": "2026-12-16T21:54:32.775Z"
   },
   "CGEM": {
     "shortInterestPct": "21.39%",
@@ -340,11 +340,11 @@
     "fetchedAt": "2026-10-12T21:13:18.184Z"
   },
   "NVDA": {
-    "shortInterestPct": "1.32%",
-    "daysToCover": 1.6,
-    "finvizFloat": 23190000000,
+    "shortInterestPct": "1.45%",
+    "daysToCover": 1.56,
+    "finvizFloat": 23090000000,
     "success": true,
-    "fetchedAt": "2026-12-03T13:38:10.011Z"
+    "fetchedAt": "2026-12-16T21:54:31.572Z"
   },
   "SKYD": {
     "shortInterestPct": "22.48%",
@@ -368,11 +368,11 @@
     "fetchedAt": "2026-10-14T17:34:58.257Z"
   },
   "AMD": {
-    "shortInterestPct": "3.00%",
-    "daysToCover": 1.66,
+    "shortInterestPct": "2.76%",
+    "daysToCover": 1.49,
     "finvizFloat": 1630000000,
     "success": true,
-    "fetchedAt": "2026-12-02T11:57:49.104Z"
+    "fetchedAt": "2026-12-16T21:54:33.371Z"
   },
   "UNH": {
     "shortInterestPct": "1.56%",

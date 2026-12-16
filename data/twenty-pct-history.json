@@ -7720,5 +7720,332 @@
         "mktCap": null
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "up": [
+      {
+        "ticker": "MB",
+        "price": 5.26,
+        "changePct": 71.9,
+        "sector": "Consumer Cyclical",
+        "industry": "Restaurants",
+        "mktCap": 90235300
+      },
+      {
+        "ticker": "GVAI",
+        "price": 5.6,
+        "changePct": 44.33,
+        "sector": "Financial Services",
+        "industry": "Financial - Conglomerates",
+        "mktCap": 47194000
+      },
+      {
+        "ticker": "TSNIX",
+        "price": 58.24,
+        "changePct": 44.18,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 9655898470
+      },
+      {
+        "ticker": "FBYD",
+        "price": 5.88,
+        "changePct": 43.07,
+        "sector": "Industrials",
+        "industry": "Conglomerates",
+        "mktCap": 267537775
+      },
+      {
+        "ticker": "TILCX",
+        "price": 26.75,
+        "changePct": 42.76,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 4212215473
+      },
+      {
+        "ticker": "VCMDX",
+        "price": 28.78,
+        "changePct": 38.67,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 2427870669
+      },
+      {
+        "ticker": "VWUSX",
+        "price": 67.55,
+        "changePct": 37.6,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 38391356530
+      },
+      {
+        "ticker": "VWUAX",
+        "price": 175.11,
+        "changePct": 37.6,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 38391891962
+      },
+      {
+        "ticker": "FRSX",
+        "price": 6.79,
+        "changePct": 33.4,
+        "sector": "Consumer Cyclical",
+        "industry": "Auto - Parts",
+        "mktCap": 2801900
+      },
+      {
+        "ticker": "TRLGX",
+        "price": 76.81,
+        "changePct": 32.83,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 34041194084
+      },
+      {
+        "ticker": "TRGOX",
+        "price": 76.17,
+        "changePct": 32.81,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 17266840727
+      },
+      {
+        "ticker": "ALKS",
+        "price": 67.91,
+        "changePct": 27.2,
+        "sector": "Healthcare",
+        "industry": "Drug Manufacturers - Specialty & Generic",
+        "mktCap": 11411836801
+      },
+      {
+        "ticker": "ETRA",
+        "price": 10.92,
+        "changePct": 26.68,
+        "sector": "Healthcare",
+        "industry": "Medical - Pharmaceuticals",
+        "mktCap": 231640500
+      },
+      {
+        "ticker": "SFWL",
+        "price": 6.18,
+        "changePct": 26.12,
+        "sector": "Industrials",
+        "industry": "Integrated Freight & Logistics",
+        "mktCap": 34923940
+      },
+      {
+        "ticker": "ARAY",
+        "price": 5.36,
+        "changePct": 26.12,
+        "sector": "Healthcare",
+        "industry": "Medical - Devices",
+        "mktCap": 16080000
+      },
+      {
+        "ticker": "XENE",
+        "price": 52.86,
+        "changePct": 24.88,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 5195329242
+      },
+      {
+        "ticker": "PUL",
+        "price": 42.4831,
+        "changePct": 24.32,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 1338153
+      },
+      {
+        "ticker": "CLYD",
+        "price": 6.76,
+        "changePct": 22.8,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 24458762
+      },
+      {
+        "ticker": "FRVO",
+        "price": 16.55,
+        "changePct": 22.59,
+        "sector": "Utilities",
+        "industry": "Renewable Utilities",
+        "mktCap": 4876322452
+      },
+      {
+        "ticker": "AGCC",
+        "price": 9.99,
+        "changePct": 21.68,
+        "sector": "Consumer Defensive",
+        "industry": "Beverages - Wineries & Distilleries",
+        "mktCap": 276400245
+      },
+      {
+        "ticker": "CD",
+        "price": 5.28,
+        "changePct": 21.38,
+        "sector": "Financial Services",
+        "industry": "Financial - Capital Markets",
+        "mktCap": 687983299
+      }
+    ],
+    "down": [
+      {
+        "ticker": "BMDSX",
+        "price": 8.37,
+        "changePct": -51.56,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 533820705
+      },
+      {
+        "ticker": "PHSKX",
+        "price": 17.28,
+        "changePct": -49.13,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 262287642
+      },
+      {
+        "ticker": "BMDIX",
+        "price": 10.57,
+        "changePct": -45.82,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 591819130
+      },
+      {
+        "ticker": "VRMGX",
+        "price": 20.74,
+        "changePct": -44.62,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 286623108
+      },
+      {
+        "ticker": "HLMGX",
+        "price": 18.74,
+        "changePct": -37.82,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "HLMVX",
+        "price": 18.97,
+        "changePct": -37.74,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "ESPRX",
+        "price": 23.76,
+        "changePct": -35.78,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "USBOX",
+        "price": 14.2,
+        "changePct": -32.48,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "QFVIX",
+        "price": 22.4,
+        "changePct": -28.93,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "SGACX",
+        "price": 10.96,
+        "changePct": -28.92,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "QFVOX",
+        "price": 22.62,
+        "changePct": -28.44,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "QGIAX",
+        "price": 18.3,
+        "changePct": -27.58,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "HLMEX",
+        "price": 8.79,
+        "changePct": -27.42,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "VQSRX",
+        "price": 16.74,
+        "changePct": -27.19,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "AGXI",
+        "price": 8.92,
+        "changePct": -26.52,
+        "sector": "Financial Services",
+        "industry": "Financial - Conglomerates",
+        "mktCap": 1090449328
+      },
+      {
+        "ticker": "SCATX",
+        "price": 40.35,
+        "changePct": -26.25,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "PKSCX",
+        "price": 22.7,
+        "changePct": -25.89,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "HNASX",
+        "price": 12.49,
+        "changePct": -25.88,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "RNNEX",
+        "price": 55.07,
+        "changePct": -25.51,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      }
+    ]
   }
 ]
