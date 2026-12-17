@@ -21,11 +21,11 @@
     "fetchedAt": "2026-09-23T12:39:22.445Z"
   },
   "JPM": {
-    "shortInterestPct": "0.90%",
-    "daysToCover": 3.3,
+    "shortInterestPct": "0.98%",
+    "daysToCover": 3.33,
     "finvizFloat": 2640000000,
     "success": true,
-    "fetchedAt": "2026-11-22T18:25:10.385Z"
+    "fetchedAt": "2026-12-17T18:37:27.770Z"
   },
   "GRML": {
     "shortInterestPct": "7.75%",
@@ -71,17 +71,17 @@
   },
   "GOOGL": {
     "shortInterestPct": "1.50%",
-    "daysToCover": 2.97,
+    "daysToCover": 2.54,
     "finvizFloat": 5850000000,
     "success": true,
-    "fetchedAt": "2026-11-16T21:55:33.644Z"
+    "fetchedAt": "2026-12-17T18:37:24.700Z"
   },
   "GOOG": {
-    "shortInterestPct": "1.11%",
-    "daysToCover": 2.61,
+    "shortInterestPct": "1.20%",
+    "daysToCover": 2.75,
     "finvizFloat": 5130000000,
     "success": true,
-    "fetchedAt": "2026-12-03T13:38:11.220Z"
+    "fetchedAt": "2026-12-17T18:37:25.462Z"
   },
   "WHLR": {
     "shortInterestPct": "11.51%",
@@ -112,11 +112,11 @@
     "fetchedAt": "2026-09-23T17:26:46.684Z"
   },
   "AMZN": {
-    "shortInterestPct": "0.96%",
-    "daysToCover": 2.41,
+    "shortInterestPct": "1.03%",
+    "daysToCover": 2.37,
     "finvizFloat": 9840000000,
     "success": true,
-    "fetchedAt": "2026-11-16T21:55:32.122Z"
+    "fetchedAt": "2026-12-17T18:37:23.181Z"
   },
   "ORCL": {
     "shortInterestPct": "2.68%",
@@ -203,11 +203,11 @@
     "fetchedAt": "2026-09-24T17:31:44.298Z"
   },
   "MSFT": {
-    "shortInterestPct": "0.92%",
-    "daysToCover": 2.75,
+    "shortInterestPct": "1.10%",
+    "daysToCover": 3.12,
     "finvizFloat": 7310000000,
     "success": true,
-    "fetchedAt": "2026-12-04T13:52:25.354Z"
+    "fetchedAt": "2026-12-17T18:37:23.937Z"
   },
   "AESI": {
     "shortInterestPct": "29.97%",
@@ -273,11 +273,11 @@
     "fetchedAt": "2026-10-03T17:36:32.899Z"
   },
   "TSLA": {
-    "shortInterestPct": "2.25%",
-    "daysToCover": 1.75,
+    "shortInterestPct": "2.24%",
+    "daysToCover": 1.73,
     "finvizFloat": 2820000000,
     "success": true,
-    "fetchedAt": "2026-12-04T21:43:10.313Z"
+    "fetchedAt": "2026-12-17T18:37:26.228Z"
   },
   "MXL": {
     "shortInterestPct": "5.68%",
@@ -1311,5 +1311,26 @@
     "finvizFloat": 48250000,
     "success": true,
     "fetchedAt": "2026-12-09T13:02:19.646Z"
+  },
+  "WOLF": {
+    "shortInterestPct": "86.37%",
+    "daysToCover": 8.96,
+    "finvizFloat": 35330000,
+    "success": true,
+    "fetchedAt": "2026-12-17T18:37:27.007Z"
+  },
+  "MEI": {
+    "shortInterestPct": "9.66%",
+    "daysToCover": 3.31,
+    "finvizFloat": 33660000,
+    "success": true,
+    "fetchedAt": "2026-12-17T18:37:28.521Z"
+  },
+  "SKIL": {
+    "shortInterestPct": "8.47%",
+    "daysToCover": 0.6,
+    "finvizFloat": 4750000,
+    "success": true,
+    "fetchedAt": "2026-12-17T18:37:29.282Z"
   }
 }

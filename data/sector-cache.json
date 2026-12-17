@@ -5197,5 +5197,125 @@
     "industry": "Asset Management",
     "mktCap": 286623108,
     "float": null
+  },
+  "SKIL": {
+    "sector": "Consumer Defensive",
+    "industry": "Education & Training Services",
+    "mktCap": 48932865,
+    "float": null
+  },
+  "OCC": {
+    "sector": "Technology",
+    "industry": "Communication Equipment",
+    "mktCap": 116537824,
+    "float": null
+  },
+  "IA": {
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense",
+    "mktCap": 454281696,
+    "float": null
+  },
+  "BOT": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 596583324,
+    "float": null
+  },
+  "DFSC": {
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense",
+    "mktCap": 2579163,
+    "float": null
+  },
+  "CIFG": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Leveraged",
+    "mktCap": 4524612,
+    "float": null
+  },
+  "MSFLX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Global",
+    "mktCap": 834219289,
+    "float": null
+  },
+  "MSFBX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Global",
+    "mktCap": 844481420,
+    "float": null
+  },
+  "MSFAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 871488357,
+    "float": null
+  },
+  "ADCCX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 231548243,
+    "float": null
+  },
+  "AWEIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 681179255,
+    "float": null
+  },
+  "VLAIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 291802528,
+    "float": null
+  },
+  "VLAAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 197307229,
+    "float": null
+  },
+  "TWCCX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 16697217789,
+    "float": null
+  },
+  "ACEVX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 747059485,
+    "float": null
+  },
+  "JLGAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 26008319,
+    "float": null
+  },
+  "ADSIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 283552976,
+    "float": null
+  },
+  "MSSVX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 55363760,
+    "float": null
+  },
+  "FMND": {
+    "sector": "Technology",
+    "industry": "Software - Application",
+    "mktCap": 7634600,
+    "float": null
+  },
+  "CIPMX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 1660449735,
+    "float": null
   }
 }

@@ -8047,5 +8047,380 @@
         "mktCap": null
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "up": [
+      {
+        "ticker": "DPU",
+        "price": 18.7833,
+        "changePct": 4842.97,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "OCC",
+        "price": 13.2,
+        "changePct": 63.98,
+        "sector": "Technology",
+        "industry": "Communication Equipment",
+        "mktCap": 116537824
+      },
+      {
+        "ticker": "SKIL",
+        "price": 5.33,
+        "changePct": 46.03,
+        "sector": "Consumer Defensive",
+        "industry": "Education & Training Services",
+        "mktCap": 48932865
+      },
+      {
+        "ticker": "MEI",
+        "price": 8.13,
+        "changePct": 43.39,
+        "sector": "Technology",
+        "industry": "Hardware, Equipment & Parts",
+        "mktCap": 194622246
+      },
+      {
+        "ticker": "AIIO",
+        "price": 10.68,
+        "changePct": 42.97,
+        "sector": "Technology",
+        "industry": "Software - Infrastructure",
+        "mktCap": 8398986
+      },
+      {
+        "ticker": "MRNX",
+        "price": 203.09,
+        "changePct": 39.29,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 7376943
+      },
+      {
+        "ticker": "WOLF",
+        "price": 28.985,
+        "changePct": 33.94,
+        "sector": "Technology",
+        "industry": "Semiconductors",
+        "mktCap": 1833575688
+      },
+      {
+        "ticker": "IAM",
+        "price": 23.9588,
+        "changePct": 27.24,
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "mktCap": 172500000
+      },
+      {
+        "ticker": "IA",
+        "price": 25.44,
+        "changePct": 26.69,
+        "sector": "Industrials",
+        "industry": "Aerospace & Defense",
+        "mktCap": 454281696
+      },
+      {
+        "ticker": "NCT",
+        "price": 7.59,
+        "changePct": 24.94,
+        "sector": "Industrials",
+        "industry": "Marine Shipping",
+        "mktCap": 17345570
+      },
+      {
+        "ticker": "BOT",
+        "price": 24.32,
+        "changePct": 24.91,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 596583324
+      },
+      {
+        "ticker": "DFSC",
+        "price": 8.795,
+        "changePct": 24.75,
+        "sector": "Industrials",
+        "industry": "Aerospace & Defense",
+        "mktCap": 2579163
+      },
+      {
+        "ticker": "BGIN",
+        "price": 5.94,
+        "changePct": 24.53,
+        "sector": "Technology",
+        "industry": "Computer Hardware",
+        "mktCap": 592832347
+      },
+      {
+        "ticker": "USGG",
+        "price": 7.205,
+        "changePct": 24.22,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 10845972
+      },
+      {
+        "ticker": "CIFG",
+        "price": 24.16,
+        "changePct": 24.09,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 4524612
+      },
+      {
+        "ticker": "NVDB",
+        "price": 10.315,
+        "changePct": 23.98,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 3442183
+      },
+      {
+        "ticker": "SOXL",
+        "price": 44.26,
+        "changePct": 23.06,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 41576975437
+      },
+      {
+        "ticker": "NVDL",
+        "price": 11.095,
+        "changePct": 23.41,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 1939367644
+      }
+    ],
+    "down": [
+      {
+        "ticker": "MSFLX",
+        "price": 13.02,
+        "changePct": -50.21,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Global",
+        "mktCap": 834219289
+      },
+      {
+        "ticker": "MSFBX",
+        "price": 13.29,
+        "changePct": -49.77,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Global",
+        "mktCap": 844481420
+      },
+      {
+        "ticker": "MSFAX",
+        "price": 14.19,
+        "changePct": -48.27,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 871488357
+      },
+      {
+        "ticker": "ADCCX",
+        "price": 8.44,
+        "changePct": -40.52,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 231548243
+      },
+      {
+        "ticker": "AWEIX",
+        "price": 18.49,
+        "changePct": -36,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 681179255
+      },
+      {
+        "ticker": "VLAIX",
+        "price": 22.2,
+        "changePct": -35.84,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 291802528
+      },
+      {
+        "ticker": "VLAAX",
+        "price": 22.13,
+        "changePct": -35.76,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 197307229
+      },
+      {
+        "ticker": "BMNZ",
+        "price": 11.29,
+        "changePct": -31.74,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 20457442
+      },
+      {
+        "ticker": "TWCCX",
+        "price": 36.83,
+        "changePct": -28.65,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 16697217789
+      },
+      {
+        "ticker": "ACEVX",
+        "price": 8.44,
+        "changePct": -28.35,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 747059485
+      },
+      {
+        "ticker": "VCMDX",
+        "price": 20.74,
+        "changePct": -27.94,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 2427870669
+      },
+      {
+        "ticker": "JLGAX",
+        "price": 12.18,
+        "changePct": -27.8,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 26008319
+      },
+      {
+        "ticker": "ADSIX",
+        "price": 15.07,
+        "changePct": -27.16,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 283552976
+      },
+      {
+        "ticker": "VWUSX",
+        "price": 50.13,
+        "changePct": -25.79,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 38391356530
+      },
+      {
+        "ticker": "VWUAX",
+        "price": 129.96,
+        "changePct": -25.78,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 38391891962
+      },
+      {
+        "ticker": "MSSVX",
+        "price": 6.86,
+        "changePct": -23.86,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 55363760
+      },
+      {
+        "ticker": "FMND",
+        "price": 5.7003,
+        "changePct": -23.49,
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "mktCap": 7634600
+      },
+      {
+        "ticker": "CIPMX",
+        "price": 15.66,
+        "changePct": -23.46,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 1660449735
+      },
+      {
+        "ticker": "NVD",
+        "price": 5.0153,
+        "changePct": -23.43,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 67917048
+      },
+      {
+        "ticker": "MLKN",
+        "price": 12.68,
+        "changePct": -23.38,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "SOXS",
+        "price": 33.828,
+        "changePct": -23.03,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 106846669
+      },
+      {
+        "ticker": "TWIEX",
+        "price": 9.95,
+        "changePct": -22.27,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "CIPIX",
+        "price": 16.86,
+        "changePct": -22.12,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "SKSEX",
+        "price": 25.14,
+        "changePct": -21.24,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "GVALX",
+        "price": 12.12,
+        "changePct": -21.09,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "MIPTX",
+        "price": 17.62,
+        "changePct": -21.06,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "SMST",
+        "price": 50.77,
+        "changePct": -21.03,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 8061554
+      },
+      {
+        "ticker": "ANTUX",
+        "price": 8.27,
+        "changePct": -21.01,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      }
+    ]
   }
 ]
