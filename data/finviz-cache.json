@@ -1332,5 +1332,12 @@
     "finvizFloat": 4750000,
     "success": true,
     "fetchedAt": "2026-12-17T18:37:29.282Z"
+  },
+  "PRGS": {
+    "shortInterestPct": "9.91%",
+    "daysToCover": 7.54,
+    "finvizFloat": 39910000,
+    "success": true,
+    "fetchedAt": "2026-12-18T18:20:45.558Z"
   }
 }

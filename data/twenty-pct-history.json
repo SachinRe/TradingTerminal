@@ -8422,5 +8422,131 @@
         "mktCap": null
       }
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "up": [],
+    "down": [
+      {
+        "ticker": "NBTX",
+        "price": 20.45,
+        "changePct": -36.8,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 1234781061
+      },
+      {
+        "ticker": "MWEFX",
+        "price": 26.32,
+        "changePct": -33.5,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Global",
+        "mktCap": 837486687
+      },
+      {
+        "ticker": "RPGL",
+        "price": 31.22,
+        "changePct": -27.41,
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "mktCap": 889348
+      },
+      {
+        "ticker": "IASMX",
+        "price": 13.35,
+        "changePct": -26.85,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 11845335
+      },
+      {
+        "ticker": "MIGHX",
+        "price": 27.06,
+        "changePct": -25.48,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 5658109672
+      },
+      {
+        "ticker": "RGTZ",
+        "price": 9.1,
+        "changePct": -24.5,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 21695535
+      },
+      {
+        "ticker": "ICSCX",
+        "price": 25.21,
+        "changePct": -23.79,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 717188576
+      },
+      {
+        "ticker": "WMKSX",
+        "price": 11.8,
+        "changePct": -23.18,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 126612006
+      },
+      {
+        "ticker": "TIPA",
+        "price": 75.81,
+        "changePct": -22.69,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Bonds",
+        "mktCap": 20457900
+      },
+      {
+        "ticker": "WBENX",
+        "price": 12.6,
+        "changePct": -21.15,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 736627626
+      },
+      {
+        "ticker": "WESNX",
+        "price": 16.87,
+        "changePct": -21.06,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 269683837
+      },
+      {
+        "ticker": "WESJX",
+        "price": 17.35,
+        "changePct": -20.92,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 270151385
+      },
+      {
+        "ticker": "BESIX",
+        "price": 17.28,
+        "changePct": -20.92,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 270169707
+      },
+      {
+        "ticker": "MDFSX",
+        "price": 6.96,
+        "changePct": -20.91,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 93357661
+      },
+      {
+        "ticker": "PRGS",
+        "price": 29.7765,
+        "changePct": -20.08,
+        "sector": "Technology",
+        "industry": "Software - Infrastructure",
+        "mktCap": 1216007450
+      }
+    ]
   }
 ]

@@ -5317,5 +5317,113 @@
     "industry": "Asset Management",
     "mktCap": 1660449735,
     "float": null
+  },
+  "PRGS": {
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "mktCap": 1216007450,
+    "float": null
+  },
+  "TIPA": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Bonds",
+    "mktCap": 20457900,
+    "float": null
+  },
+  "MWEFX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Global",
+    "mktCap": 837486687,
+    "float": null
+  },
+  "IASMX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 11845335,
+    "float": null
+  },
+  "MIGHX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 5658109672,
+    "float": null
+  },
+  "ICSCX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 717188576,
+    "float": null
+  },
+  "WMKSX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 126612006,
+    "float": null
+  },
+  "WBENX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 736627626,
+    "float": null
+  },
+  "WESNX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 269683837,
+    "float": null
+  },
+  "WESJX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 270151385,
+    "float": null
+  },
+  "BESIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 270169707,
+    "float": null
+  },
+  "MDFSX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 93357661,
+    "float": null
+  },
+  "NOSGX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 388472435,
+    "float": null
+  },
+  "MNDFX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 95490377,
+    "float": null
+  },
+  "HCAC": {
+    "sector": "Financial Services",
+    "industry": "Shell Companies",
+    "mktCap": 132040230,
+    "float": null
+  },
+  "ANNPX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 1177046013,
+    "float": null
+  },
+  "BB": {
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "mktCap": 7381927400,
+    "float": null
+  },
+  "CCL": {
+    "sector": "Consumer Cyclical",
+    "industry": "Travel Services",
+    "mktCap": 42254373304,
+    "float": 1248460973
   }
 }
