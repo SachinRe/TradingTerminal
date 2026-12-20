@@ -8548,5 +8548,268 @@
         "mktCap": 1216007450
       }
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "up": [
+      {
+        "ticker": "LIS",
+        "price": 13.98,
+        "changePct": 54.82,
+        "sector": "Industrials",
+        "industry": "Specialty Business Services",
+        "mktCap": 1045843800
+      },
+      {
+        "ticker": "GSHR",
+        "price": 15,
+        "changePct": 40.58,
+        "sector": "Financial Services",
+        "industry": "Shell Companies",
+        "mktCap": 306811605
+      },
+      {
+        "ticker": "FXHO",
+        "price": 7.18,
+        "changePct": 40.23,
+        "sector": "Technology",
+        "industry": "Consumer Electronics",
+        "mktCap": 1131442
+      },
+      {
+        "ticker": "ZJYL",
+        "price": 5.85,
+        "changePct": 39.95,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "TRVG",
+        "price": 5.08,
+        "changePct": 34.75,
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "mktCap": 371202981
+      },
+      {
+        "ticker": "JLHL",
+        "price": 14.37,
+        "changePct": 32.32,
+        "sector": "Basic Materials",
+        "industry": "Construction Materials",
+        "mktCap": 351326842
+      },
+      {
+        "ticker": "QSPC",
+        "price": 5.3,
+        "changePct": 27.71,
+        "sector": "Industrials",
+        "industry": "Aerospace & Defense",
+        "mktCap": 633487509
+      },
+      {
+        "ticker": "AIL",
+        "price": 70.37,
+        "changePct": 26.66,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 70
+      },
+      {
+        "ticker": "ANTO",
+        "price": 41.99,
+        "changePct": 25.72,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 42
+      },
+      {
+        "ticker": "ARQQ",
+        "price": 21.18,
+        "changePct": 25.55,
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "mktCap": 277742304
+      },
+      {
+        "ticker": "ANTU",
+        "price": 69.4533,
+        "changePct": 25,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 2778132
+      },
+      {
+        "ticker": "ANTC",
+        "price": 55.5422,
+        "changePct": 24.92,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 56
+      }
+    ],
+    "down": [
+      {
+        "ticker": "NWGPX",
+        "price": 8.78,
+        "changePct": -58.66,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 60228210
+      },
+      {
+        "ticker": "NWGSX",
+        "price": 10.75,
+        "changePct": -53.62,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 68368742
+      },
+      {
+        "ticker": "NWKEX",
+        "price": 11.15,
+        "changePct": -52.71,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 70077594
+      },
+      {
+        "ticker": "NBTX",
+        "price": 19.7,
+        "changePct": -39.12,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 1234781061
+      },
+      {
+        "ticker": "SCGVX",
+        "price": 13.51,
+        "changePct": -37.16,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Global",
+        "mktCap": 440881787
+      },
+      {
+        "ticker": "SCMGX",
+        "price": 14.61,
+        "changePct": -35.33,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Global",
+        "mktCap": 440881792
+      },
+      {
+        "ticker": "RGTZ",
+        "price": 7.83,
+        "changePct": -35.04,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 21695535
+      },
+      {
+        "ticker": "NWHZX",
+        "price": 49.55,
+        "changePct": -33.92,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 683770676
+      },
+      {
+        "ticker": "NWKCX",
+        "price": 55.79,
+        "changePct": -31.25,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 683770664
+      },
+      {
+        "ticker": "FTRNX",
+        "price": 137.22,
+        "changePct": -29.4,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 2920552607
+      },
+      {
+        "ticker": "CAMSX",
+        "price": 12.47,
+        "changePct": -26.39,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 43369201
+      },
+      {
+        "ticker": "HNLVX",
+        "price": 14.62,
+        "changePct": -25.82,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 625477475
+      },
+      {
+        "ticker": "HAVLX",
+        "price": 14.64,
+        "changePct": -25.76,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 626010265
+      },
+      {
+        "ticker": "HILVX",
+        "price": 14.99,
+        "changePct": -25.24,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 630255509
+      },
+      {
+        "ticker": "ANTY",
+        "price": 6.32,
+        "changePct": -25.21,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "CAMMX",
+        "price": 13.88,
+        "changePct": -25.01,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "ANTQ",
+        "price": 5.065,
+        "changePct": -24.99,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "ANS",
+        "price": 6.435,
+        "changePct": -24.08,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      },
+      {
+        "ticker": "HCAC",
+        "price": 5.815,
+        "changePct": -24.03,
+        "sector": "Financial Services",
+        "industry": "Shell Companies",
+        "mktCap": 132040230
+      },
+      {
+        "ticker": "RGOIX",
+        "price": 17.21,
+        "changePct": -23.95,
+        "sector": null,
+        "industry": null,
+        "mktCap": null
+      }
+    ]
   }
 ]

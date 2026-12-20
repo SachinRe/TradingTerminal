@@ -5425,5 +5425,125 @@
     "industry": "Travel Services",
     "mktCap": 42254373304,
     "float": 1248460973
+  },
+  "LIS": {
+    "sector": "Industrials",
+    "industry": "Specialty Business Services",
+    "mktCap": 1045843800,
+    "float": null
+  },
+  "GSHR": {
+    "sector": "Financial Services",
+    "industry": "Shell Companies",
+    "mktCap": 306811605,
+    "float": null
+  },
+  "JLHL": {
+    "sector": "Basic Materials",
+    "industry": "Construction Materials",
+    "mktCap": 351326842,
+    "float": null
+  },
+  "QSPC": {
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense",
+    "mktCap": 633487509,
+    "float": null
+  },
+  "AIL": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Leveraged",
+    "mktCap": 70,
+    "float": null
+  },
+  "ANTO": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Leveraged",
+    "mktCap": 42,
+    "float": null
+  },
+  "ANTU": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Leveraged",
+    "mktCap": 2778132,
+    "float": null
+  },
+  "ANTC": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Leveraged",
+    "mktCap": 56,
+    "float": null
+  },
+  "NWGPX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 60228210,
+    "float": null
+  },
+  "NWGSX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 68368742,
+    "float": null
+  },
+  "NWKEX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 70077594,
+    "float": null
+  },
+  "SCGVX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Global",
+    "mktCap": 440881787,
+    "float": null
+  },
+  "SCMGX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Global",
+    "mktCap": 440881792,
+    "float": null
+  },
+  "NWHZX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 683770676,
+    "float": null
+  },
+  "NWKCX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 683770664,
+    "float": null
+  },
+  "FTRNX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 2920552607,
+    "float": null
+  },
+  "CAMSX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 43369201,
+    "float": null
+  },
+  "HNLVX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 625477475,
+    "float": null
+  },
+  "HAVLX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 626010265,
+    "float": null
+  },
+  "HILVX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 630255509,
+    "float": null
   }
 }
