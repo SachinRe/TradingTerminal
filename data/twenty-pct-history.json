@@ -8811,5 +8811,292 @@
         "mktCap": null
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "up": [
+      {
+        "ticker": "CSBR",
+        "price": 13.1,
+        "changePct": 94.07,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 186904250
+      },
+      {
+        "ticker": "DGNX",
+        "price": 9.53,
+        "changePct": 67.19,
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "mktCap": 3768008
+      },
+      {
+        "ticker": "EUDA",
+        "price": 5.84,
+        "changePct": 49.36,
+        "sector": "Healthcare",
+        "industry": "Medical - Care Facilities",
+        "mktCap": 52999553
+      },
+      {
+        "ticker": "DPU",
+        "price": 28,
+        "changePct": 47.38,
+        "sector": "Industrials",
+        "industry": "Specialty Business Services",
+        "mktCap": 21000
+      },
+      {
+        "ticker": "CURX",
+        "price": 5.15,
+        "changePct": 34.82,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 8076312
+      },
+      {
+        "ticker": "MEGL",
+        "price": 15.97,
+        "changePct": 33.08,
+        "sector": "Financial Services",
+        "industry": "Financial - Capital Markets",
+        "mktCap": 12872
+      },
+      {
+        "ticker": "CARS",
+        "price": 16.93,
+        "changePct": 31.96,
+        "sector": "Communication Services",
+        "industry": "Internet Content & Information",
+        "mktCap": 946438247
+      },
+      {
+        "ticker": "JOB",
+        "price": 7.12,
+        "changePct": 30.88,
+        "sector": "Industrials",
+        "industry": "Staffing & Employment Services",
+        "mktCap": 26075975
+      },
+      {
+        "ticker": "JAGX",
+        "price": 6.9121,
+        "changePct": 28.96,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 14960120
+      },
+      {
+        "ticker": "CLNN",
+        "price": 5.15,
+        "changePct": 23.21,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 74160901
+      },
+      {
+        "ticker": "ONDG",
+        "price": 16.25,
+        "changePct": 20.62,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 119458427
+      },
+      {
+        "ticker": "RVNL",
+        "price": 16.0504,
+        "changePct": 20.22,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 7110363
+      },
+      {
+        "ticker": "SRL",
+        "price": 5.03,
+        "changePct": 20.05,
+        "sector": "Financial Services",
+        "industry": "Financial - Capital Markets",
+        "mktCap": 85543163
+      }
+    ],
+    "down": [
+      {
+        "ticker": "NWGPX",
+        "price": 8.78,
+        "changePct": -58.66,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 60228210
+      },
+      {
+        "ticker": "NWGSX",
+        "price": 10.75,
+        "changePct": -53.62,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 68368742
+      },
+      {
+        "ticker": "NWKEX",
+        "price": 11.15,
+        "changePct": -52.71,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 70077594
+      },
+      {
+        "ticker": "SCGVX",
+        "price": 13.51,
+        "changePct": -37.16,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Global",
+        "mktCap": 440881787
+      },
+      {
+        "ticker": "SCMGX",
+        "price": 14.61,
+        "changePct": -35.33,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Global",
+        "mktCap": 440881792
+      },
+      {
+        "ticker": "SVAQ",
+        "price": 6.71,
+        "changePct": -35.17,
+        "sector": "Financial Services",
+        "industry": "Shell Companies",
+        "mktCap": 148660050
+      },
+      {
+        "ticker": "NWHZX",
+        "price": 49.55,
+        "changePct": -33.92,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 683770676
+      },
+      {
+        "ticker": "NWKCX",
+        "price": 55.79,
+        "changePct": -31.25,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 683770664
+      },
+      {
+        "ticker": "FTRNX",
+        "price": 137.22,
+        "changePct": -29.4,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 2920552607
+      },
+      {
+        "ticker": "VKTX",
+        "price": 28.03,
+        "changePct": -27.72,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 4765272313
+      },
+      {
+        "ticker": "GSHR",
+        "price": 10.92,
+        "changePct": -27.2,
+        "sector": "Financial Services",
+        "industry": "Shell Companies",
+        "mktCap": 306811605
+      },
+      {
+        "ticker": "RPGL",
+        "price": 29.8,
+        "changePct": -26.85,
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "mktCap": 889348
+      },
+      {
+        "ticker": "CAMSX",
+        "price": 12.47,
+        "changePct": -26.39,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 43369201
+      },
+      {
+        "ticker": "NBCM",
+        "price": 20.35,
+        "changePct": -26.21,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 285208567
+      },
+      {
+        "ticker": "HNLVX",
+        "price": 14.62,
+        "changePct": -25.82,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 625477475
+      },
+      {
+        "ticker": "HAVLX",
+        "price": 14.64,
+        "changePct": -25.76,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 626010265
+      },
+      {
+        "ticker": "HILVX",
+        "price": 14.99,
+        "changePct": -25.24,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 630255509
+      },
+      {
+        "ticker": "CAMMX",
+        "price": 13.88,
+        "changePct": -25.01,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 26301850
+      },
+      {
+        "ticker": "RGOIX",
+        "price": 17.21,
+        "changePct": -23.95,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Global",
+        "mktCap": 309029764
+      },
+      {
+        "ticker": "FXHO",
+        "price": 5.5,
+        "changePct": -23.4,
+        "sector": "Technology",
+        "industry": "Consumer Electronics",
+        "mktCap": 1131442
+      },
+      {
+        "ticker": "GSXCX",
+        "price": 23.7,
+        "changePct": -23.15,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 281070790
+      },
+      {
+        "ticker": "LCU",
+        "price": 6.19,
+        "changePct": -22.63,
+        "sector": "Basic Materials",
+        "industry": "Copper",
+        "mktCap": 98981814
+      }
+    ]
   }
 ]

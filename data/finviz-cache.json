@@ -1339,5 +1339,19 @@
     "finvizFloat": 39910000,
     "success": true,
     "fetchedAt": "2026-12-18T18:20:45.558Z"
+  },
+  "CARS": {
+    "shortInterestPct": "13.82%",
+    "daysToCover": 7.51,
+    "finvizFloat": 44900000,
+    "success": true,
+    "fetchedAt": "2026-12-21T21:49:06.282Z"
+  },
+  "CSBR": {
+    "shortInterestPct": "1.11%",
+    "daysToCover": 8.03,
+    "finvizFloat": 6190000,
+    "success": true,
+    "fetchedAt": "2026-12-21T21:49:06.899Z"
   }
 }

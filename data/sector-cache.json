@@ -5545,5 +5545,83 @@
     "industry": "Asset Management",
     "mktCap": 630255509,
     "float": null
+  },
+  "CARS": {
+    "sector": "Communication Services",
+    "industry": "Internet Content & Information",
+    "mktCap": 946438247,
+    "float": null
+  },
+  "CSBR": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "mktCap": 186904250,
+    "float": null
+  },
+  "CURX": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "mktCap": 8076312,
+    "float": null
+  },
+  "SVAQ": {
+    "sector": "Financial Services",
+    "industry": "Shell Companies",
+    "mktCap": 148660050,
+    "float": null
+  },
+  "MEGL": {
+    "sector": "Financial Services",
+    "industry": "Financial - Capital Markets",
+    "mktCap": 12872,
+    "float": null
+  },
+  "JOB": {
+    "sector": "Industrials",
+    "industry": "Staffing & Employment Services",
+    "mktCap": 26075975,
+    "float": null
+  },
+  "CLNN": {
+    "sector": "Healthcare",
+    "industry": "Biotechnology",
+    "mktCap": 74160901,
+    "float": null
+  },
+  "NBCM": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 285208567,
+    "float": null
+  },
+  "CAMMX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 26301850,
+    "float": null
+  },
+  "RGOIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Global",
+    "mktCap": 309029764,
+    "float": null
+  },
+  "GSXCX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 281070790,
+    "float": null
+  },
+  "LCU": {
+    "sector": "Basic Materials",
+    "industry": "Copper",
+    "mktCap": 98981814,
+    "float": null
+  },
+  "DPU": {
+    "sector": "Industrials",
+    "industry": "Specialty Business Services",
+    "mktCap": 21000,
+    "float": null
   }
 }
