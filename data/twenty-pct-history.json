@@ -9098,5 +9098,220 @@
         "mktCap": 98981814
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "up": [
+      {
+        "ticker": "CLRO",
+        "price": 5.44,
+        "changePct": 37.03,
+        "sector": "Technology",
+        "industry": "Communication Equipment",
+        "mktCap": 15116078
+      },
+      {
+        "ticker": "ATYR",
+        "price": 5.05,
+        "changePct": 26.57,
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "mktCap": 15424244
+      },
+      {
+        "ticker": "NCT",
+        "price": 8.85,
+        "changePct": 24.12,
+        "sector": "Industrials",
+        "industry": "Marine Shipping",
+        "mktCap": 17345570
+      },
+      {
+        "ticker": "ANTU",
+        "price": 66.55,
+        "changePct": 23.03,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 2778132
+      },
+      {
+        "ticker": "BLNK",
+        "price": 6.69,
+        "changePct": 22.98,
+        "sector": "Industrials",
+        "industry": "Engineering & Construction",
+        "mktCap": 32379854
+      },
+      {
+        "ticker": "AOMC",
+        "price": 10.81,
+        "changePct": 22.84,
+        "sector": "Basic Materials",
+        "industry": "Industrial Materials",
+        "mktCap": 322158009
+      },
+      {
+        "ticker": "ANTO",
+        "price": 39.98,
+        "changePct": 22.11,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 42
+      },
+      {
+        "ticker": "ANTC",
+        "price": 53.23,
+        "changePct": 21.79,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 56
+      },
+      {
+        "ticker": "CMCT",
+        "price": 6.83,
+        "changePct": 21.31,
+        "sector": "Real Estate",
+        "industry": "REIT - Office",
+        "mktCap": 13091021
+      },
+      {
+        "ticker": "AIL",
+        "price": 66.8818,
+        "changePct": 21.15,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 70
+      }
+    ],
+    "down": [
+      {
+        "ticker": "FMGIX",
+        "price": 5.949,
+        "changePct": -56.54,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 30925044
+      },
+      {
+        "ticker": "FCIVX",
+        "price": 5.9937,
+        "changePct": -56.35,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 31081560
+      },
+      {
+        "ticker": "RIVRX",
+        "price": 12.36,
+        "changePct": -52.84,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 40159778
+      },
+      {
+        "ticker": "RIVBX",
+        "price": 13.58,
+        "changePct": -50.51,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 42145924
+      },
+      {
+        "ticker": "DPU",
+        "price": 27.01,
+        "changePct": -24.78,
+        "sector": "Industrials",
+        "industry": "Specialty Business Services",
+        "mktCap": 21000
+      },
+      {
+        "ticker": "PGRNX",
+        "price": 17.44,
+        "changePct": -23.94,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Global",
+        "mktCap": 1157812876
+      },
+      {
+        "ticker": "PGINX",
+        "price": 17.84,
+        "changePct": -23.53,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 1164061855
+      },
+      {
+        "ticker": "AVPAX",
+        "price": 18.76,
+        "changePct": -23.02,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 2494842029
+      },
+      {
+        "ticker": "CPXR",
+        "price": 16.1,
+        "changePct": -23,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 368014
+      },
+      {
+        "ticker": "ABSYX",
+        "price": 19.85,
+        "changePct": -22.28,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 2518867735
+      },
+      {
+        "ticker": "ANS",
+        "price": 6.12,
+        "changePct": -21.94,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 6
+      },
+      {
+        "ticker": "ANTY",
+        "price": 6.11,
+        "changePct": -21.77,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 244400
+      },
+      {
+        "ticker": "AVFIX",
+        "price": 20.55,
+        "changePct": -21.74,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 2536196211
+      },
+      {
+        "ticker": "AAGPX",
+        "price": 19.37,
+        "changePct": -21.45,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 2246079768
+      },
+      {
+        "ticker": "BNAI",
+        "price": 9.55,
+        "changePct": -21.07,
+        "sector": "Technology",
+        "industry": "Software - Infrastructure",
+        "mktCap": 55184636
+      },
+      {
+        "ticker": "GTMUX",
+        "price": 19.43,
+        "changePct": -20.92,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 846144965
+      }
+    ]
   }
 ]

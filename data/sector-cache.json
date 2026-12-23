@@ -5623,5 +5623,125 @@
     "industry": "Specialty Business Services",
     "mktCap": 21000,
     "float": null
+  },
+  "BLNK": {
+    "sector": "Industrials",
+    "industry": "Engineering & Construction",
+    "mktCap": 32379854,
+    "float": null
+  },
+  "AOMC": {
+    "sector": "Basic Materials",
+    "industry": "Industrial Materials",
+    "mktCap": 322158009,
+    "float": null
+  },
+  "CPXR": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Leveraged",
+    "mktCap": 368014,
+    "float": null
+  },
+  "SDHC": {
+    "sector": "Consumer Cyclical",
+    "industry": "Residential Construction",
+    "mktCap": 61787286,
+    "float": null
+  },
+  "FMGIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 30925044,
+    "float": null
+  },
+  "FCIVX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 31081560,
+    "float": null
+  },
+  "RIVRX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 40159778,
+    "float": null
+  },
+  "RIVBX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 42145924,
+    "float": null
+  },
+  "PGRNX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Global",
+    "mktCap": 1157812876,
+    "float": null
+  },
+  "PGINX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 1164061855,
+    "float": null
+  },
+  "AVPAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 2494842029,
+    "float": null
+  },
+  "ABSYX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 2518867735,
+    "float": null
+  },
+  "ANS": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Leveraged",
+    "mktCap": 6,
+    "float": null
+  },
+  "ANTY": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Leveraged",
+    "mktCap": 244400,
+    "float": null
+  },
+  "AVFIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 2536196211,
+    "float": null
+  },
+  "AAGPX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 2246079768,
+    "float": null
+  },
+  "GTMUX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 846144965,
+    "float": null
+  },
+  "BLYAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 160863909,
+    "float": null
+  },
+  "TIVFX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 175729846,
+    "float": null
+  },
+  "THPMX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 52227460,
+    "float": null
   }
 }
