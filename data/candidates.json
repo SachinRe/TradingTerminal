@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T18:38:00.142Z",
-  "generatedSlot": "10:30am PT",
+  "generatedAt": "2026-12-24T22:09:00.798Z",
+  "generatedSlot": "2:00pm PT",
   "wsjHeadlines": [
     {
       "title": "Trade Truce Helps Extend Stock Rally",
@@ -156,10 +156,17 @@
       "tickers": []
     },
     {
-      "title": "Comex Gold Ends the Week 0.77% Lower at $3631.10",
+      "title": "U.S. Stocks Climb as Santa Rally Window Opens",
+      "description": "U.S. stocks are positioning for a Santa rally, ending the short Christmas Eve trading session higher as investors cheered a six-month extension of the White House’s trade truce with China.",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde?mod=rss_markets_main",
+      "pubDate": "Thu, 24 Dec 2026 18:42:00 GMT",
+      "tickers": []
+    },
+    {
+      "title": "Gold Settles Higher as Oil Prices, Dollar Slip",
       "description": "Comex gold settled 0.8% higher and silver rose 2.3%, with both metals up for two consecutive sessions.",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
-      "pubDate": "Thu, 24 Dec 2026 18:33:00 GMT",
+      "pubDate": "Thu, 24 Dec 2026 18:37:00 GMT",
       "tickers": []
     },
     {
@@ -181,13 +188,6 @@
       "description": "Investors are hoping for a so-called &#x201c;Santa Claus&#x201d; rally, a seasonal trend where equities typically climb in the final weeks of the year.",
       "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main",
       "pubDate": "Thu, 24 Dec 2026 05:29:00 GMT",
-      "tickers": []
-    },
-    {
-      "title": "U.S. Stocks Rise as AI Optimism Returns",
-      "description": "U.S. stocks rose as traders shrugged off interest-rate and inflation concerns and jumped back into artificial-intelligence bets.",
-      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd?mod=rss_markets_main",
-      "pubDate": "Wed, 23 Dec 2026 21:56:00 GMT",
       "tickers": []
     },
     {
@@ -233,17 +233,17 @@
       "tickers": []
     },
     {
-      "title": "Oil Futures Extend Decline in Light Pre-Holiday Trade",
-      "description": "Oil futures added to the previous session’s losses amid easing market concerns about a near-term escalation in the Middle East.",
+      "title": "Oil Ends Week a Little Higher Amid Simmering Middle-East Risks",
+      "description": "Crude futures ended the holiday-shortened week moderately higher as easing concerns about Middle East military escalation offset worries about increased attacks on shipping in the Persian Gulf.",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
-      "pubDate": "Thu, 24 Dec 2026 15:04:00 GMT",
+      "pubDate": "Thu, 24 Dec 2026 19:17:00 GMT",
       "tickers": []
     },
     {
-      "title": "U.S. Natural Gas Futures Lower on Weather Outlook",
-      "description": "U.S. natural gas futures fell as the outlook for weather-driven demand remained subdued and inventories are comfortably above the five-year average for the time of year.",
+      "title": "U.S. Natural Gas Futures Settle Lower on Weather Outlook",
+      "description": "U.S. natural gas futures fell for a second straight session with the market looking past the Christmas holiday to relatively mild weather expected into early January.",
       "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7?mod=rss_markets_main",
-      "pubDate": "Thu, 24 Dec 2026 13:50:00 GMT",
+      "pubDate": "Thu, 24 Dec 2026 18:53:00 GMT",
       "tickers": []
     },
     {
@@ -268,10 +268,10 @@
       "tickers": []
     },
     {
-      "title": "Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ",
-      "description": "The dollar rose to 161.98 yen. The Japanese currency fell to a one-week low against the dollar as investors digested comments BOJ Govrnor’s comments and bet on further Fed tightening.",
+      "title": "U.S. Dollar Little Changed",
+      "description": "The dollar was little changed against a basket of global currencies after strengthening in the last session.",
       "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
-      "pubDate": "Thu, 24 Dec 2026 11:22:00 GMT",
+      "pubDate": "Thu, 24 Dec 2026 20:36:00 GMT",
       "tickers": []
     },
     {
@@ -297,11 +297,11 @@
       {
         "ticker": "NVDA",
         "name": "NVIDIA Corporation",
-        "price": 140.86,
-        "changePct": 0.08526360665056454,
-        "volume": 2380860,
+        "price": 141.06,
+        "changePct": 0.22736961773482534,
+        "volume": 2380960,
         "avgVolume": 8455456.370370371,
-        "rvol": 0.28157675892492506,
+        "rvol": 0.2815885856076752,
         "hasProfileData": true,
         "megaCap": true,
         "source": "Alpaca (free real-time, IEX feed) + Financial Modeling Prep (screener lists)",
@@ -350,9 +350,9 @@
         "name": "AAPL",
         "price": 345.42,
         "changePct": 0.9203260583749772,
-        "volume": 454714,
+        "volume": 454754,
         "avgVolume": 1385188.1851851852,
-        "rvol": 0.32826875428424873,
+        "rvol": 0.32829763122705535,
         "hasProfileData": true,
         "megaCap": true,
         "source": "Alpaca (free real-time, IEX feed) + Financial Modeling Prep (screener lists)",
@@ -399,11 +399,11 @@
       {
         "ticker": "AMZN",
         "name": "AMZN",
-        "price": 273.23,
-        "changePct": 0.029287937030950367,
-        "volume": 343500,
+        "price": 273.89,
+        "changePct": 0.27091341753615567,
+        "volume": 343540,
         "avgVolume": 1550767.7037037036,
-        "rvol": 0.2215031943079662,
+        "rvol": 0.22152898798415926,
         "hasProfileData": true,
         "megaCap": true,
         "source": "Alpaca (free real-time, IEX feed) + Financial Modeling Prep (screener lists)",
@@ -433,11 +433,11 @@
       {
         "ticker": "AVGO",
         "name": "AVGO",
-        "price": 398.51,
-        "changePct": -0.26528518157018854,
-        "volume": 267447,
+        "price": 396.28,
+        "changePct": -0.8233851390244564,
+        "volume": 267527,
         "avgVolume": 1050627.2592592593,
-        "rvol": 0.2545593574152668,
+        "rvol": 0.2546355024032204,
         "hasProfileData": true,
         "megaCap": true,
         "source": "Alpaca (free real-time, IEX feed) + Financial Modeling Prep (screener lists)",
@@ -605,9 +605,9 @@
         "name": "GOOG",
         "price": 287.94,
         "changePct": 0.8617065994115103,
-        "volume": 110386,
+        "volume": 110390,
         "avgVolume": 698282.3333333334,
-        "rvol": 0.1580821892959247,
+        "rvol": 0.1580879176378991,
         "hasProfileData": true,
         "megaCap": true,
         "source": "Alpaca (free real-time, IEX feed) + Financial Modeling Prep (screener lists)",
@@ -622,9 +622,9 @@
         "name": "UNH",
         "price": 350.415,
         "changePct": 1.2145807457901392,
-        "volume": 99150,
+        "volume": 99160,
         "avgVolume": 370172.14814814815,
-        "rvol": 0.2678483524382249,
+        "rvol": 0.26787536689636293,
         "hasProfileData": true,
         "megaCap": true,
         "source": "Alpaca (free real-time, IEX feed) + Financial Modeling Prep (screener lists)",
@@ -924,23 +924,6 @@
         "industry": "Asset Management"
       },
       {
-        "ticker": "WWNPX",
-        "name": "Kinetics Paradigm No Load",
-        "price": 75.88,
-        "changePct": -23.22946,
-        "volume": 0,
-        "avgVolume": null,
-        "rvol": null,
-        "hasProfileData": false,
-        "megaCap": false,
-        "source": "Financial Modeling Prep (free tier, licensed API)",
-        "sourceUrl": "https://financialmodelingprep.com/quote/WWNPX",
-        "catalystHeadline": null,
-        "catalystUrl": null,
-        "sector": "Financial Services",
-        "industry": "Asset Management"
-      },
-      {
         "ticker": "SSAIX",
         "name": "State Street International Stock Selection Fund;N",
         "price": 12.04,
@@ -1128,23 +1111,6 @@
         "industry": "Asset Management"
       },
       {
-        "ticker": "SLANX",
-        "name": "DWS Latin America Equity A",
-        "price": 29.66,
-        "changePct": -14.45053,
-        "volume": 0,
-        "avgVolume": null,
-        "rvol": null,
-        "hasProfileData": false,
-        "megaCap": false,
-        "source": "Financial Modeling Prep (free tier, licensed API)",
-        "sourceUrl": "https://financialmodelingprep.com/quote/SLANX",
-        "catalystHeadline": null,
-        "catalystUrl": null,
-        "sector": "Financial Services",
-        "industry": "Asset Management"
-      },
-      {
         "ticker": "NEFJX",
         "name": "Natixis Funds Trust I Vaughan Nelson Small Cap Value Fund",
         "price": 17.68,
@@ -1164,8 +1130,8 @@
       {
         "ticker": "SOXL",
         "name": "Direxion Daily Semiconductor Bull 3X ETF",
-        "price": 38.87,
-        "changePct": -2.94632,
+        "price": 38.77,
+        "changePct": -3.196,
         "volume": 0,
         "avgVolume": null,
         "rvol": null,
@@ -1230,23 +1196,6 @@
         "industry": "Information Technology Services"
       },
       {
-        "ticker": "SNDK",
-        "name": "Sandisk Corporation",
-        "price": 87.45,
-        "changePct": 0.15461,
-        "volume": 0,
-        "avgVolume": null,
-        "rvol": null,
-        "hasProfileData": false,
-        "megaCap": false,
-        "source": "Financial Modeling Prep (free tier, licensed API)",
-        "sourceUrl": "https://financialmodelingprep.com/quote/SNDK",
-        "catalystHeadline": null,
-        "catalystUrl": null,
-        "sector": "Technology",
-        "industry": "Computer Hardware"
-      },
-      {
         "ticker": "USAR",
         "name": "USA Rare Earth Inc",
         "price": 6.095,
@@ -1264,27 +1213,27 @@
         "industry": "Industrial Materials"
       },
       {
-        "ticker": "TQQQ",
-        "name": "ProShares UltraPro QQQ",
-        "price": 54.51,
-        "changePct": 1.47059,
+        "ticker": "SNDK",
+        "name": "Sandisk Corporation",
+        "price": 87.46,
+        "changePct": 0.16607,
         "volume": 0,
         "avgVolume": null,
         "rvol": null,
         "hasProfileData": false,
         "megaCap": false,
         "source": "Financial Modeling Prep (free tier, licensed API)",
-        "sourceUrl": "https://financialmodelingprep.com/quote/TQQQ",
+        "sourceUrl": "https://financialmodelingprep.com/quote/SNDK",
         "catalystHeadline": null,
         "catalystUrl": null,
-        "sector": "Financial Services",
-        "industry": "Asset Management"
+        "sector": "Technology",
+        "industry": "Computer Hardware"
       },
       {
         "ticker": "SOXS",
         "name": "Direxion Daily Semiconductor Bear 3X ETF",
-        "price": 37,
-        "changePct": 3.03537,
+        "price": 36.97,
+        "changePct": 2.95182,
         "volume": 0,
         "avgVolume": null,
         "rvol": null,
@@ -1298,10 +1247,27 @@
         "industry": "Asset Management - Leveraged"
       },
       {
+        "ticker": "TQQQ",
+        "name": "ProShares UltraPro QQQ",
+        "price": 54.49,
+        "changePct": 1.43336,
+        "volume": 0,
+        "avgVolume": null,
+        "rvol": null,
+        "hasProfileData": false,
+        "megaCap": false,
+        "source": "Financial Modeling Prep (free tier, licensed API)",
+        "sourceUrl": "https://financialmodelingprep.com/quote/TQQQ",
+        "catalystHeadline": null,
+        "catalystUrl": null,
+        "sector": "Financial Services",
+        "industry": "Asset Management"
+      },
+      {
         "ticker": "SPCX",
         "name": "Space Exploration Technologies Corp.",
-        "price": 155.1,
-        "changePct": 0.12265,
+        "price": 155.15,
+        "changePct": 0.15493,
         "volume": 0,
         "avgVolume": null,
         "rvol": null,
@@ -1368,8 +1334,8 @@
       {
         "ticker": "BMNR",
         "name": "Bitmine Immersion Technologies, Inc.",
-        "price": 13.67,
-        "changePct": 3.16981,
+        "price": 13.7,
+        "changePct": 3.39623,
         "volume": 0,
         "avgVolume": null,
         "rvol": null,
@@ -1400,10 +1366,27 @@
         "industry": "Asset Management - Leveraged"
       },
       {
+        "ticker": "SPY",
+        "name": "State Street SPDR S&P 500 ETF",
+        "price": 740.23,
+        "changePct": 0.78836,
+        "volume": 0,
+        "avgVolume": null,
+        "rvol": null,
+        "hasProfileData": false,
+        "megaCap": false,
+        "source": "Financial Modeling Prep (free tier, licensed API)",
+        "sourceUrl": "https://financialmodelingprep.com/quote/SPY",
+        "catalystHeadline": null,
+        "catalystUrl": null,
+        "sector": "Financial Services",
+        "industry": "Asset Management"
+      },
+      {
         "ticker": "KORU",
         "name": "Direxion Daily MSCI South Korea Bull 3X ETF",
-        "price": 6.6728,
-        "changePct": -0.84993,
+        "price": 6.62,
+        "changePct": -1.63447,
         "volume": 0,
         "avgVolume": null,
         "rvol": null,
@@ -1432,34 +1415,17 @@
         "catalystUrl": null,
         "sector": "Technology",
         "industry": "Software - Infrastructure"
-      },
-      {
-        "ticker": "VTEB",
-        "name": "Vanguard Tax-Exempt Bond ETF",
-        "price": 47.5899,
-        "changePct": 0.24202,
-        "volume": 0,
-        "avgVolume": null,
-        "rvol": null,
-        "hasProfileData": false,
-        "megaCap": false,
-        "source": "Financial Modeling Prep (free tier, licensed API)",
-        "sourceUrl": "https://financialmodelingprep.com/quote/VTEB",
-        "catalystHeadline": null,
-        "catalystUrl": null,
-        "sector": "Financial Services",
-        "industry": "Asset Management - Bonds"
       }
     ],
     "rawMoveCounts": {
       "up20": 8,
-      "down20": 4,
-      "poolSize": 44,
+      "down20": 3,
+      "poolSize": 42,
       "upMovers": [
         {
           "ticker": "XIFR",
-          "price": 10.815,
-          "changePct": 96.28
+          "price": 10.78,
+          "changePct": 95.64
         },
         {
           "ticker": "HCAC",
@@ -1504,11 +1470,6 @@
           "changePct": -25.89
         },
         {
-          "ticker": "WWNPX",
-          "price": 75.88,
-          "changePct": -23.23
-        },
-        {
           "ticker": "SSAIX",
           "price": 12.04,
           "changePct": -22.12
@@ -1528,57 +1489,57 @@
   },
   "buzz": [
     {
-      "ticker": "MU",
-      "name": "Micron Technology Inc",
-      "price": 759.67,
+      "ticker": "USAR",
+      "name": "USA Rare Earth Inc",
+      "price": 6.42,
       "changePct": 0,
       "volume": 0,
       "source": "StockTwits trending (public feed — real substitute for X, which has no free read API)",
-      "sourceUrl": "https://stocktwits.com/symbol/MU",
-      "catalystHeadline": null,
-      "catalystUrl": null
-    },
-    {
-      "ticker": "ANT",
-      "name": "Anthropic",
-      "price": 157.05,
-      "changePct": 0,
-      "volume": 0,
-      "source": "StockTwits trending (public feed — real substitute for X, which has no free read API)",
-      "sourceUrl": "https://stocktwits.com/symbol/ANT",
-      "catalystHeadline": null,
-      "catalystUrl": null
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp",
-      "price": 141.99,
-      "changePct": 0,
-      "volume": 0,
-      "source": "StockTwits trending (public feed — real substitute for X, which has no free read API)",
-      "sourceUrl": "https://stocktwits.com/symbol/NVDA",
-      "catalystHeadline": null,
-      "catalystUrl": null
-    },
-    {
-      "ticker": "MP",
-      "name": "MP Materials Corporation",
-      "price": 41.58,
-      "changePct": 0,
-      "volume": 0,
-      "source": "StockTwits trending (public feed — real substitute for X, which has no free read API)",
-      "sourceUrl": "https://stocktwits.com/symbol/MP",
+      "sourceUrl": "https://stocktwits.com/symbol/USAR",
       "catalystHeadline": null,
       "catalystUrl": null
     },
     {
       "ticker": "ONDS",
       "name": "Ondas Inc",
-      "price": 5.15,
+      "price": 5.16,
       "changePct": 0,
       "volume": 0,
       "source": "StockTwits trending (public feed — real substitute for X, which has no free read API)",
       "sourceUrl": "https://stocktwits.com/symbol/ONDS",
+      "catalystHeadline": null,
+      "catalystUrl": null
+    },
+    {
+      "ticker": "LLY",
+      "name": "Lilly(Eli) & Co",
+      "price": 1349.6,
+      "changePct": 0,
+      "volume": 0,
+      "source": "StockTwits trending (public feed — real substitute for X, which has no free read API)",
+      "sourceUrl": "https://stocktwits.com/symbol/LLY",
+      "catalystHeadline": null,
+      "catalystUrl": null
+    },
+    {
+      "ticker": "JEPQ",
+      "name": "JPMorgan Nasdaq Equity Premium Income ETF",
+      "price": 55.53,
+      "changePct": 0,
+      "volume": 0,
+      "source": "StockTwits trending (public feed — real substitute for X, which has no free read API)",
+      "sourceUrl": "https://stocktwits.com/symbol/JEPQ",
+      "catalystHeadline": null,
+      "catalystUrl": null
+    },
+    {
+      "ticker": "CAR",
+      "name": "Avis Budget Group Inc",
+      "price": 144.66,
+      "changePct": 0,
+      "volume": 0,
+      "source": "StockTwits trending (public feed — real substitute for X, which has no free read API)",
+      "sourceUrl": "https://stocktwits.com/symbol/CAR",
       "catalystHeadline": null,
       "catalystUrl": null
     }
@@ -1959,8 +1920,8 @@
     {
       "date": "2026-12-24",
       "up20": 8,
-      "down20": 4,
-      "poolSize": 44
+      "down20": 3,
+      "poolSize": 42
     }
   ]
 }

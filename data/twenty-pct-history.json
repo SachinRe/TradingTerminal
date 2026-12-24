@@ -9319,8 +9319,8 @@
     "up": [
       {
         "ticker": "XIFR",
-        "price": 10.815,
-        "changePct": 96.28,
+        "price": 10.78,
+        "changePct": 95.64,
         "sector": "Utilities",
         "industry": "Renewable Utilities",
         "mktCap": 1019560278
@@ -9390,14 +9390,6 @@
         "sector": "Financial Services",
         "industry": "Asset Management",
         "mktCap": 904404833
-      },
-      {
-        "ticker": "WWNPX",
-        "price": 75.88,
-        "changePct": -23.23,
-        "sector": "Financial Services",
-        "industry": "Asset Management",
-        "mktCap": 640109794
       },
       {
         "ticker": "SSAIX",
