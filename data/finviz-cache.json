@@ -1222,11 +1222,11 @@
     "fetchedAt": "2026-11-25T21:57:19.194Z"
   },
   "AGLT": {
-    "shortInterestPct": "9.99%",
-    "daysToCover": 1.29,
-    "finvizFloat": 38850000,
+    "shortInterestPct": "2.40%",
+    "daysToCover": 0.93,
+    "finvizFloat": 159340000,
     "success": true,
-    "fetchedAt": "2026-11-25T21:57:19.767Z"
+    "fetchedAt": "2026-12-24T18:37:59.638Z"
   },
   "JEM": {
     "shortInterestPct": null,
@@ -1353,5 +1353,12 @@
     "finvizFloat": 6190000,
     "success": true,
     "fetchedAt": "2026-12-21T21:49:06.899Z"
+  },
+  "XIFR": {
+    "shortInterestPct": "7.94%",
+    "daysToCover": 3.6,
+    "finvizFloat": 91160000,
+    "success": true,
+    "fetchedAt": "2026-12-24T18:37:58.991Z"
   }
 }

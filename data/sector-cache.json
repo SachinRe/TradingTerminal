@@ -5743,5 +5743,107 @@
     "industry": "Asset Management",
     "mktCap": 52227460,
     "float": null
+  },
+  "XIFR": {
+    "sector": "Utilities",
+    "industry": "Renewable Utilities",
+    "mktCap": 1019560278,
+    "float": null
+  },
+  "FLD": {
+    "sector": "Financial Services",
+    "industry": "Financial - Capital Markets",
+    "mktCap": 863380,
+    "float": null
+  },
+  "KXIN": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto - Dealerships",
+    "mktCap": 161698,
+    "float": null
+  },
+  "LBGJ": {
+    "sector": "Industrials",
+    "industry": "Industrial - Machinery",
+    "mktCap": 4938,
+    "float": null
+  },
+  "DSPIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 904404833,
+    "float": null
+  },
+  "WWNPX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 640109794,
+    "float": null
+  },
+  "SSAIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 179524166,
+    "float": null
+  },
+  "DMIDX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 928913876,
+    "float": null
+  },
+  "PESPX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 934153917,
+    "float": null
+  },
+  "DISIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 614813884,
+    "float": null
+  },
+  "DISSX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 617828020,
+    "float": null
+  },
+  "VDIGX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 27591337068,
+    "float": null
+  },
+  "VEXRX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 17960916216,
+    "float": null
+  },
+  "VEXPX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 17984968340,
+    "float": null
+  },
+  "SLANX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 273794634,
+    "float": null
+  },
+  "NEFJX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 1089319590,
+    "float": null
+  },
+  "USAR": {
+    "sector": "Basic Materials",
+    "industry": "Industrial Materials",
+    "mktCap": 2287574973,
+    "float": null
   }
 }
