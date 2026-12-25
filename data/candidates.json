@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T18:38:26.597Z",
-  "generatedSlot": "10:30am PT",
+  "generatedAt": "2026-12-25T22:07:57.304Z",
+  "generatedSlot": "2:00pm PT",
   "wsjHeadlines": [
     {
       "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
@@ -10,7 +10,7 @@
       "tickers": []
     },
     {
-      "title": "This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit",
+      "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
       "description": "Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.",
       "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
       "pubDate": "Fri, 25 Dec 2026 10:30:00 GMT",
@@ -191,6 +191,13 @@
       "tickers": []
     },
     {
+      "title": "Opinion | The Benefit of High Credit-Card Interest",
+      "description": "The effective deregulation of the industry in 1978 proved to be a boon for middle-class consumers.",
+      "link": "https://www.wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61?mod=rss_markets_main",
+      "pubDate": "Fri, 25 Dec 2026 20:00:00 GMT",
+      "tickers": []
+    },
+    {
       "title": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember",
       "description": "A recap on my 2026 predictions, where I missed and where I was right on the money.",
       "link": "https://www.wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_markets_main",
@@ -223,13 +230,6 @@
       "description": "Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good.",
       "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main",
       "pubDate": "Sun, 20 Dec 2026 21:44:00 GMT",
-      "tickers": []
-    },
-    {
-      "title": "Opinion | Time to Grab Putin’s Assets",
-      "description": "Trump officials yukking it up with Lavrov at Mar-a-Lago was a revolting spectacle.",
-      "link": "https://www.wsj.com/opinion/russian-assets-europe-vladimir-putin-g-20-f835fb54?mod=rss_markets_main",
-      "pubDate": "Wed, 16 Dec 2026 23:10:00 GMT",
       "tickers": []
     },
     {
@@ -1337,57 +1337,57 @@
   },
   "buzz": [
     {
-      "ticker": "TGTX",
-      "name": "TG Therapeutics Inc",
-      "price": 65.91,
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "price": 140.87,
       "changePct": 0,
       "volume": 0,
       "source": "StockTwits trending (public feed — real substitute for X, which has no free read API)",
-      "sourceUrl": "https://stocktwits.com/symbol/TGTX",
+      "sourceUrl": "https://stocktwits.com/symbol/NVDA",
       "catalystHeadline": null,
       "catalystUrl": null
     },
     {
-      "ticker": "SPY",
-      "name": "SPDR S&P 500 ETF Trust",
-      "price": 739.84,
+      "ticker": "OMER",
+      "name": "Omeros Corp",
+      "price": 15.01,
       "changePct": 0,
       "volume": 0,
       "source": "StockTwits trending (public feed — real substitute for X, which has no free read API)",
-      "sourceUrl": "https://stocktwits.com/symbol/SPY",
+      "sourceUrl": "https://stocktwits.com/symbol/OMER",
       "catalystHeadline": null,
       "catalystUrl": null
     },
     {
-      "ticker": "RKLB",
-      "name": "Rocket Lab USA Inc",
-      "price": 56.05,
+      "ticker": "ANET",
+      "name": "Arista Networks Inc",
+      "price": 234.75,
       "changePct": 0,
       "volume": 0,
       "source": "StockTwits trending (public feed — real substitute for X, which has no free read API)",
-      "sourceUrl": "https://stocktwits.com/symbol/RKLB",
+      "sourceUrl": "https://stocktwits.com/symbol/ANET",
       "catalystHeadline": null,
       "catalystUrl": null
     },
     {
-      "ticker": "RKT",
-      "name": "Rocket Companies Inc",
-      "price": 15.62,
+      "ticker": "UBER",
+      "name": "Uber Technologies Inc",
+      "price": 61.55,
       "changePct": 0,
       "volume": 0,
       "source": "StockTwits trending (public feed — real substitute for X, which has no free read API)",
-      "sourceUrl": "https://stocktwits.com/symbol/RKT",
+      "sourceUrl": "https://stocktwits.com/symbol/UBER",
       "catalystHeadline": null,
       "catalystUrl": null
     },
     {
-      "ticker": "LUNR",
-      "name": "Intuitive Machines Inc",
-      "price": 10.03,
+      "ticker": "TMUS",
+      "name": "T-Mobile US Inc",
+      "price": 172.75,
       "changePct": 0,
       "volume": 0,
       "source": "StockTwits trending (public feed — real substitute for X, which has no free read API)",
-      "sourceUrl": "https://stocktwits.com/symbol/LUNR",
+      "sourceUrl": "https://stocktwits.com/symbol/TMUS",
       "catalystHeadline": null,
       "catalystUrl": null
     }
