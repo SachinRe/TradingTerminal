@@ -5845,5 +5845,17 @@
     "industry": "Industrial Materials",
     "mktCap": 2287574973,
     "float": null
+  },
+  "BGLYX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 98316570,
+    "float": null
+  },
+  "BGLAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Global",
+    "mktCap": 98439566,
+    "float": null
   }
 }

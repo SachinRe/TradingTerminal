@@ -9408,5 +9408,75 @@
         "mktCap": 928913876
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "up": [
+      {
+        "ticker": "XIFR",
+        "price": 10.78,
+        "changePct": 95.64,
+        "sector": "Utilities",
+        "industry": "Renewable Utilities",
+        "mktCap": 1019560278
+      },
+      {
+        "ticker": "HCAC",
+        "price": 7.8,
+        "changePct": 33.79,
+        "sector": "Financial Services",
+        "industry": "Shell Companies",
+        "mktCap": 132040230
+      },
+      {
+        "ticker": "SPWR",
+        "price": 7.19,
+        "changePct": 28.62,
+        "sector": "Energy",
+        "industry": "Solar",
+        "mktCap": 49385028
+      },
+      {
+        "ticker": "FLD",
+        "price": 9.8,
+        "changePct": 28.1,
+        "sector": "Financial Services",
+        "industry": "Financial - Capital Markets",
+        "mktCap": 863380
+      },
+      {
+        "ticker": "LBGJ",
+        "price": 5.27,
+        "changePct": 26.99,
+        "sector": "Industrials",
+        "industry": "Industrial - Machinery",
+        "mktCap": 4938
+      },
+      {
+        "ticker": "KXIN",
+        "price": 5.8,
+        "changePct": 25.54,
+        "sector": "Consumer Cyclical",
+        "industry": "Auto - Dealerships",
+        "mktCap": 161698
+      },
+      {
+        "ticker": "LIS",
+        "price": 9.825,
+        "changePct": 25.16,
+        "sector": "Industrials",
+        "industry": "Specialty Business Services",
+        "mktCap": 1045843800
+      },
+      {
+        "ticker": "AGLT",
+        "price": 17.86,
+        "changePct": 22.83,
+        "sector": "Industrials",
+        "industry": "Industrial - Machinery",
+        "mktCap": 1577975303
+      }
+    ],
+    "down": []
   }
 ]
