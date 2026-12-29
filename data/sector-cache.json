@@ -5857,5 +5857,125 @@
     "industry": "Asset Management - Global",
     "mktCap": 98439566,
     "float": null
+  },
+  "SGLY": {
+    "sector": "Industrials",
+    "industry": "Integrated Freight & Logistics",
+    "mktCap": 3679731,
+    "float": null
+  },
+  "XRPI": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Cryptocurrency",
+    "mktCap": 68547737,
+    "float": null
+  },
+  "BPAC": {
+    "sector": "Financial Services",
+    "industry": "Financial - Conglomerates",
+    "mktCap": 73448538,
+    "float": null
+  },
+  "FHCCX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 2300891142,
+    "float": null
+  },
+  "FELCX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 3268237918,
+    "float": null
+  },
+  "FACTX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 2592066823,
+    "float": null
+  },
+  "FSLEX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 460467370,
+    "float": null
+  },
+  "FSCPX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 359069085,
+    "float": null
+  },
+  "FACDX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 2689018843,
+    "float": null
+  },
+  "FELTX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 3149564222,
+    "float": null
+  },
+  "FELAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 3306414358,
+    "float": null
+  },
+  "TDTH": {
+    "sector": "Technology",
+    "industry": "Information Technology Services",
+    "mktCap": 3653924,
+    "float": null
+  },
+  "FHCIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 2787421028,
+    "float": null
+  },
+  "FELIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 3653958401,
+    "float": null
+  },
+  "ADBT": {
+    "sector": "Financial Services",
+    "industry": "Financial - Credit Services",
+    "mktCap": 29813291,
+    "float": null
+  },
+  "BHBFX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Income",
+    "mktCap": 74174823,
+    "float": null
+  },
+  "FSCIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 3225440162,
+    "float": null
+  },
+  "HCMDX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 1512949378,
+    "float": null
+  },
+  "FBTTX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 2184638187,
+    "float": null
+  },
+  "HAGAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 3389774442,
+    "float": null
   }
 }

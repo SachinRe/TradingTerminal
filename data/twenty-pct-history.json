@@ -9618,5 +9618,156 @@
       }
     ],
     "down": []
+  },
+  {
+    "date": "2026-12-29",
+    "up": [
+      {
+        "ticker": "XRPI",
+        "price": 39.37,
+        "changePct": 879.35,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Cryptocurrency",
+        "mktCap": 68547737
+      },
+      {
+        "ticker": "YAAS",
+        "price": 5.288,
+        "changePct": 31.54,
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "mktCap": 14068191
+      },
+      {
+        "ticker": "SGLY",
+        "price": 6.55,
+        "changePct": 28.68,
+        "sector": "Industrials",
+        "industry": "Integrated Freight & Logistics",
+        "mktCap": 3679731
+      },
+      {
+        "ticker": "JEM",
+        "price": 6.35,
+        "changePct": 28.23,
+        "sector": "Consumer Cyclical",
+        "industry": "Apparel - Retail",
+        "mktCap": 1286481
+      },
+      {
+        "ticker": "NFE",
+        "price": 6.82,
+        "changePct": 22.66,
+        "sector": "Energy",
+        "industry": "Oil & Gas Midstream",
+        "mktCap": 46558448
+      },
+      {
+        "ticker": "DFSC",
+        "price": 12.25,
+        "changePct": 21.41,
+        "sector": "Industrials",
+        "industry": "Aerospace & Defense",
+        "mktCap": 2579163
+      },
+      {
+        "ticker": "ROMA",
+        "price": 5.95,
+        "changePct": 21.07,
+        "sector": "Industrials",
+        "industry": "Consulting Services",
+        "mktCap": 314500951
+      }
+    ],
+    "down": [
+      {
+        "ticker": "MAAS",
+        "price": 11.15,
+        "changePct": -45.15,
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "mktCap": 6773382975
+      },
+      {
+        "ticker": "FHCCX",
+        "price": 30.32,
+        "changePct": -34.12,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 2300891142
+      },
+      {
+        "ticker": "FELCX",
+        "price": 74.22,
+        "changePct": -27.47,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 3268237918
+      },
+      {
+        "ticker": "FACTX",
+        "price": 46.27,
+        "changePct": -25.78,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 2592066823
+      },
+      {
+        "ticker": "FSLEX",
+        "price": 36.71,
+        "changePct": -25.42,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 460467370
+      },
+      {
+        "ticker": "FSCPX",
+        "price": 50.15,
+        "changePct": -23.75,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 359069085
+      },
+      {
+        "ticker": "FACDX",
+        "price": 54.43,
+        "changePct": -23,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 2689018843
+      },
+      {
+        "ticker": "FELTX",
+        "price": 95.39,
+        "changePct": -22.87,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 3149564222
+      },
+      {
+        "ticker": "FELAX",
+        "price": 106.02,
+        "changePct": -21.18,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 3306414358
+      },
+      {
+        "ticker": "TDTH",
+        "price": 5.75,
+        "changePct": -20.69,
+        "sector": "Technology",
+        "industry": "Information Technology Services",
+        "mktCap": 3653924
+      },
+      {
+        "ticker": "FHCIX",
+        "price": 65.01,
+        "changePct": -20.18,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 2787421028
+      }
+    ]
   }
 ]
