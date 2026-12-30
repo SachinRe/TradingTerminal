@@ -5977,5 +5977,107 @@
     "industry": "Asset Management",
     "mktCap": 3389774442,
     "float": null
+  },
+  "BCI": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 1645237573,
+    "float": null
+  },
+  "CYPH": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 298952092,
+    "float": null
+  },
+  "BCD": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 287359118,
+    "float": null
+  },
+  "DCMT": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 33561394,
+    "float": null
+  },
+  "RWEM": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Global",
+    "mktCap": 1694852573,
+    "float": null
+  },
+  "MQQQ": {
+    "sector": "Financial Services",
+    "industry": "Asset Management - Leveraged",
+    "mktCap": 18104203,
+    "float": null
+  },
+  "AVPT": {
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "mktCap": 4720430190,
+    "float": null
+  },
+  "OZ": {
+    "sector": "Real Estate",
+    "industry": "Real Estate - Development",
+    "mktCap": 134330260,
+    "float": null
+  },
+  "MINVX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 233448226,
+    "float": null
+  },
+  "MNVAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 233933566,
+    "float": null
+  },
+  "RIVSX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 17236091,
+    "float": null
+  },
+  "QUERX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 779462616,
+    "float": null
+  },
+  "SES": {
+    "sector": "Consumer Cyclical",
+    "industry": "Auto - Parts",
+    "mktCap": 116607524,
+    "float": null
+  },
+  "AUEIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 780438051,
+    "float": null
+  },
+  "AUENX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 782514348,
+    "float": null
+  },
+  "PAXWX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 1932044733,
+    "float": null
+  },
+  "SSHVX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 797080681,
+    "float": null
   }
 }

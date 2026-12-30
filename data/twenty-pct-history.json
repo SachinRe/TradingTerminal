@@ -9769,5 +9769,140 @@
         "mktCap": 2787421028
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "up": [
+      {
+        "ticker": "JLHL",
+        "price": 17.65,
+        "changePct": 63.43,
+        "sector": "Basic Materials",
+        "industry": "Construction Materials",
+        "mktCap": 351326842
+      },
+      {
+        "ticker": "SMX",
+        "price": 10.63,
+        "changePct": 28.54,
+        "sector": "Industrials",
+        "industry": "Specialty Business Services",
+        "mktCap": 580870
+      },
+      {
+        "ticker": "SGLY",
+        "price": 7.86,
+        "changePct": 26.57,
+        "sector": "Industrials",
+        "industry": "Integrated Freight & Logistics",
+        "mktCap": 3679731
+      },
+      {
+        "ticker": "CYPH",
+        "price": 20.25,
+        "changePct": 26.17,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 298952092
+      },
+      {
+        "ticker": "BBUL",
+        "price": 30.03,
+        "changePct": 23.12,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 780612
+      },
+      {
+        "ticker": "SVRN",
+        "price": 18.875,
+        "changePct": 21.37,
+        "sector": "Industrials",
+        "industry": "Marine Shipping",
+        "mktCap": 63646437
+      },
+      {
+        "ticker": "ZECX",
+        "price": 31.46,
+        "changePct": 20.03,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 38
+      }
+    ],
+    "down": [
+      {
+        "ticker": "RWEM",
+        "price": 21.51,
+        "changePct": -31.17,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Global",
+        "mktCap": 1694852573
+      },
+      {
+        "ticker": "DCMT",
+        "price": 24.65,
+        "changePct": -26.69,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 33561394
+      },
+      {
+        "ticker": "NFE",
+        "price": 5.11,
+        "changePct": -24.3,
+        "sector": "Energy",
+        "industry": "Oil & Gas Midstream",
+        "mktCap": 46558448
+      },
+      {
+        "ticker": "BCI",
+        "price": 17.305,
+        "changePct": -24.03,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 1645237573
+      },
+      {
+        "ticker": "BCD",
+        "price": 25.885,
+        "changePct": -23.96,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 287359118
+      },
+      {
+        "ticker": "MINVX",
+        "price": 24.39,
+        "changePct": -22.69,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 233448226
+      },
+      {
+        "ticker": "MNVAX",
+        "price": 24.34,
+        "changePct": -22.53,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 233933566
+      },
+      {
+        "ticker": "RIVSX",
+        "price": 17.68,
+        "changePct": -22.29,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 17236091
+      },
+      {
+        "ticker": "MQQQ",
+        "price": 154.75,
+        "changePct": -20.88,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 18104203
+      }
+    ]
   }
 ]

@@ -1360,5 +1360,23 @@
     "finvizFloat": 91160000,
     "success": true,
     "fetchedAt": "2026-12-24T18:37:58.991Z"
+  },
+  "BCI": {
+    "success": false,
+    "fetchedAt": "2026-12-30T18:22:55.930Z"
+  },
+  "CYPH": {
+    "shortInterestPct": "21.93%",
+    "daysToCover": 1.62,
+    "finvizFloat": 11120000,
+    "success": true,
+    "fetchedAt": "2026-12-30T18:22:56.684Z"
+  },
+  "SGLY": {
+    "shortInterestPct": "1.26%",
+    "daysToCover": 0.01,
+    "finvizFloat": 530000,
+    "success": true,
+    "fetchedAt": "2026-12-30T18:22:57.428Z"
   }
 }
