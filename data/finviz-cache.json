@@ -1378,5 +1378,26 @@
     "finvizFloat": 530000,
     "success": true,
     "fetchedAt": "2026-12-30T18:22:57.428Z"
+  },
+  "TGB": {
+    "shortInterestPct": "2.06%",
+    "daysToCover": 1.91,
+    "finvizFloat": 360510000,
+    "success": true,
+    "fetchedAt": "2026-12-31T18:35:39.679Z"
+  },
+  "IE": {
+    "shortInterestPct": "11.40%",
+    "daysToCover": 5.22,
+    "finvizFloat": 116450000,
+    "success": true,
+    "fetchedAt": "2026-12-31T18:35:40.389Z"
+  },
+  "WNW": {
+    "shortInterestPct": "1.28%",
+    "daysToCover": 0.14,
+    "finvizFloat": 26060000,
+    "success": true,
+    "fetchedAt": "2026-12-31T18:35:41.092Z"
   }
 }

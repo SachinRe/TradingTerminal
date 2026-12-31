@@ -6079,5 +6079,119 @@
     "industry": "Asset Management",
     "mktCap": 797080681,
     "float": null
+  },
+  "TGB": {
+    "sector": "Basic Materials",
+    "industry": "Copper",
+    "mktCap": 2640784817,
+    "float": null
+  },
+  "IE": {
+    "sector": "Basic Materials",
+    "industry": "Copper",
+    "mktCap": 996070427,
+    "float": null
+  },
+  "WNW": {
+    "sector": "Consumer Cyclical",
+    "industry": "Specialty Retail",
+    "mktCap": 180576,
+    "float": null
+  },
+  "GUNN": {
+    "sector": "Basic Materials",
+    "industry": "Other Precious Metals",
+    "mktCap": 127561665,
+    "float": null
+  },
+  "UCOP": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 4097695,
+    "float": null
+  },
+  "FOIL": {
+    "sector": "Industrials",
+    "industry": "Manufacturing - Metal Fabrication",
+    "mktCap": 1726519873,
+    "float": null
+  },
+  "NEGG": {
+    "sector": "Consumer Cyclical",
+    "industry": "Specialty Retail",
+    "mktCap": 204398110,
+    "float": null
+  },
+  "LCGRX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 1571489679,
+    "float": null
+  },
+  "LSSIX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 1654012334,
+    "float": null
+  },
+  "LSSNX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 1663912781,
+    "float": null
+  },
+  "AVEGX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 911925640,
+    "float": null
+  },
+  "LSVAX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 269367769,
+    "float": null
+  },
+  "LSCRX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 277409431,
+    "float": null
+  },
+  "LSCNX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 279121286,
+    "float": null
+  },
+  "LSSCX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 279243744,
+    "float": null
+  },
+  "PFGGX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 946105373,
+    "float": null
+  },
+  "IAFMX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 70939865,
+    "float": null
+  },
+  "IAFLX": {
+    "sector": "Financial Services",
+    "industry": "Asset Management",
+    "mktCap": 71330993,
+    "float": null
+  },
+  "FCX": {
+    "sector": "Basic Materials",
+    "industry": "Copper",
+    "mktCap": 81337139794,
+    "float": null
   }
 }

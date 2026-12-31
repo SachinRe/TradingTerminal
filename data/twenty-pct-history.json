@@ -9904,5 +9904,124 @@
         "mktCap": 18104203
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "up": [
+      {
+        "ticker": "WNW",
+        "price": 5.7,
+        "changePct": 837.35,
+        "sector": "Consumer Cyclical",
+        "industry": "Specialty Retail",
+        "mktCap": 180576
+      },
+      {
+        "ticker": "JEM",
+        "price": 6.38,
+        "changePct": 89.88,
+        "sector": "Consumer Cyclical",
+        "industry": "Apparel - Retail",
+        "mktCap": 1286481
+      },
+      {
+        "ticker": "GUNN",
+        "price": 7.43,
+        "changePct": 27.23,
+        "sector": "Basic Materials",
+        "industry": "Other Precious Metals",
+        "mktCap": 127561665
+      },
+      {
+        "ticker": "DPU",
+        "price": 22.49,
+        "changePct": 27.06,
+        "sector": "Industrials",
+        "industry": "Specialty Business Services",
+        "mktCap": 21000
+      },
+      {
+        "ticker": "TGB",
+        "price": 7.205,
+        "changePct": 24.44,
+        "sector": "Basic Materials",
+        "industry": "Copper",
+        "mktCap": 2640784817
+      },
+      {
+        "ticker": "JLHL",
+        "price": 23.59,
+        "changePct": 23.38,
+        "sector": "Basic Materials",
+        "industry": "Construction Materials",
+        "mktCap": 351326842
+      },
+      {
+        "ticker": "UCOP",
+        "price": 31.52,
+        "changePct": 21.39,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 4097695
+      },
+      {
+        "ticker": "CPXR",
+        "price": 19.435,
+        "changePct": 21.04,
+        "sector": "Financial Services",
+        "industry": "Asset Management - Leveraged",
+        "mktCap": 368014
+      }
+    ],
+    "down": [
+      {
+        "ticker": "SGLY",
+        "price": 5.9,
+        "changePct": -27.7,
+        "sector": "Industrials",
+        "industry": "Integrated Freight & Logistics",
+        "mktCap": 3679731
+      },
+      {
+        "ticker": "LCGRX",
+        "price": 20.17,
+        "changePct": -25.57,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 1571489679
+      },
+      {
+        "ticker": "LSSIX",
+        "price": 25.24,
+        "changePct": -21.66,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 1654012334
+      },
+      {
+        "ticker": "LSSNX",
+        "price": 25.99,
+        "changePct": -21.19,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 1663912781
+      },
+      {
+        "ticker": "AVEGX",
+        "price": 42.71,
+        "changePct": -20.98,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 911925640
+      },
+      {
+        "ticker": "LSVAX",
+        "price": 14.92,
+        "changePct": -20.17,
+        "sector": "Financial Services",
+        "industry": "Asset Management",
+        "mktCap": 269367769
+      }
+    ]
   }
 ]
